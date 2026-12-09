@@ -46,20 +46,6 @@
             "type": "application/octet-stream"
           },
           "imageUrl": null
-        },
-        {
-          "id": "https://yyg.js.cool/yyg/679a20a0/",
-          "author": "云野阁",
-          "description": "环境准备\n（1）使用脚本安装docker、docker-compose\n\n\n1\n\nbash <(wget -qO-",
-          "link": "https://yyg.js.cool/yyg/679a20a0/",
-          "publishedOn": "2026-08-13T13:33:06.000Z",
-          "wordCount": null,
-          "title": "docker部署phpIPAM",
-          "enclosure": {
-            "url": "https://t.alcy.cc/fj",
-            "type": "application/octet-stream"
-          },
-          "imageUrl": null
         }
       ]
     },
@@ -74,6 +60,36 @@
       "feedUrl": "http://whyes.org/feed.xml",
       "siteUrl": "http://whyes.org/",
       "articles": [
+        {
+          "id": "http://whyes.org/2026/demand-atezo-bev-tace-esmo-asia",
+          "author": null,
+          "description": "",
+          "link": "http://whyes.org/2026/demand-atezo-bev-tace-esmo-asia",
+          "publishedOn": "2026-12-07T14:14:40.000Z",
+          "wordCount": null,
+          "title": "DEMAND 研究：中期肝癌的一线治疗可以不做介入？ #ESMOAsia26",
+          "imageUrl": null
+        },
+        {
+          "id": "http://whyes.org/2026/esmo-asia-2026-emerald-2-adjuvant-durvalumab-bevacizumab",
+          "author": null,
+          "description": "",
+          "link": "http://whyes.org/2026/esmo-asia-2026-emerald-2-adjuvant-durvalumab-bevacizumab",
+          "publishedOn": "2026-12-05T02:58:13.000Z",
+          "wordCount": null,
+          "title": "EMERALD-2：靶免或单免都不能预防肝癌术后复发",
+          "imageUrl": null
+        },
+        {
+          "id": "http://whyes.org/2026/leap-012-hcc-tace-lenvatinib-pembrolizumab-final-os",
+          "author": null,
+          "description": "",
+          "link": "http://whyes.org/2026/leap-012-hcc-tace-lenvatinib-pembrolizumab-final-os",
+          "publishedOn": "2026-11-17T15:43:37.000Z",
+          "wordCount": null,
+          "title": "LEAP-012最终OS公布，再谈中期肝癌的局部联合系统治疗 #ESMO26",
+          "imageUrl": null
+        },
         {
           "id": "http://whyes.org/2026/ivonescimab-btc-first-line",
           "author": null,
@@ -101,6 +117,16 @@
       "feedUrl": "https://daverupert.com/atom.xml",
       "siteUrl": "https://daverupert.com",
       "articles": [
+        {
+          "id": "https://daverupert.com/2026/11/conventional-commit-rules-everything-around-me/",
+          "author": null,
+          "description": "There’s a community standard out there called Conventional Commit for structured git-commit messages. If you don’t know about it already, it recommends a strict type(scope?): description format for describing a code change in a repo.\nA normal git commit history might look like this:\n> git log --oneline\n\n9d30ff6 fix typo\n3062496 oops\nd0b38ad shit\nb5f8df7 redesign site\n\nThat’s all well and good, but lacks a bit of structure and detail for a big project with lots of contributors. That’s where Conventional Commit comes in. Instead of a git-commit message like add login page, it might look like this:\nfeat: add user login endpoint\n\nOr you can “scope” it to a particular section of your application:\nfeat(auth): add user login endpoint\n\nThere’s even a ! flag to signal a breaking change to your cowo…",
+          "link": "https://daverupert.com/2026/11/conventional-commit-rules-everything-around-me/",
+          "publishedOn": "2026-11-13T16:55:00.000Z",
+          "wordCount": null,
+          "title": "Conventional Commit rules everything around me",
+          "imageUrl": null
+        },
         {
           "id": "https://daverupert.com/2026/11/pseudo-pseudo-classes/",
           "author": null,
@@ -179,26 +205,6 @@
           "publishedOn": "2026-09-14T15:42:00.000Z",
           "wordCount": null,
           "title": "I wish you the best in the Offline",
-          "imageUrl": null
-        },
-        {
-          "id": "https://daverupert.com/2026/08/microlighter/",
-          "author": null,
-          "description": "I made a smol client-side syntax highlighter that uses the CSS Custom Highlights API called MicroLighter. I’ll talk about why I made it in a bit but first I wanted to… ahem… highlight… some of the features.\nZero-dependencies\n~2kb minifed+gzipped\nUses CSS ::highlight(token-name), not spans\nLeverages Textmate’s language grammars\nHuman-readable light-dark() themes\nAll languages/grammars loaded on-demand\nMoves all non-highlight functionality to a <micro-lighter> custom element\nAt some point I broke syntax highlighting on my Jekyll blog. I’ve used a handful of syntax highlighters over the years (Highlight.js, PrismJS, Rouge, Shiki, etc, etc) and I’ve felt the trade-offs between different client-side and server-side implementations. Faced with picking another, I knew I wanted to explore Bramus’s…",
-          "link": "https://daverupert.com/2026/08/microlighter/",
-          "publishedOn": "2026-08-19T15:22:00.000Z",
-          "wordCount": null,
-          "title": "Introducing Microlighter",
-          "imageUrl": null
-        },
-        {
-          "id": "https://daverupert.com/2026/08/how-to-pierce-your-shadow-belly-button/",
-          "author": null,
-          "description": "Stuart Robson’s post Solving CSS @layer Ordering in Design Systems with Design Token Metadata, a response to Chris Coyier’s Thinking Horizontally in CSS @layer, came to me at a serendipitous time. You know I love a good blog-and-response, but these posts on the topic of lowering the specificity of component-level tokens and scaling that out was a problem I was having with some of my web components.\nTheir @layer trick didn’t work for me, but here’s what did…\nThe local component variable problem\nLet’s say we have a global stylesheet with our design system tokens.\n/* theme.css */\n:root {\n\t--system-bg: #00f1;\n\t--system-fg: #000;\n\t--system-font: Inter; sans-serif;\n}\n\nAnd then we set up our web component with some local component variables that use design system tokens as defaults.\n<ui-card>\n  <…",
-          "link": "https://daverupert.com/2026/08/how-to-pierce-your-shadow-belly-button/",
-          "publishedOn": "2026-08-17T15:14:00.000Z",
-          "wordCount": null,
-          "title": "Shadow-piercing local component variables",
           "imageUrl": null
         }
       ]
@@ -502,6 +508,16 @@
       "siteUrl": "https://soulteary.com/feed/",
       "articles": [
         {
+          "id": "https://soulteary.com/2026/11/30/linux-package-download-acceleration-practice-apt-proxy-s3-cache-and-offline-repository.html",
+          "author": "苏洋(soulteary)",
+          "description": "记录开源软件包缓存工具 APT Proxy 从 2022 年 v0.5.2 到 2026 年 11 月 26 日 v0.20.1 的变化：增加 YAML 仓库定义、第三方软件源白名单、S3 兼容存储和缓存完整性校验，并支持 APT 仓库快照的预取、校验、导入与导出。本文以一台已安装 Docker 的 Linux 设备为例，说明如何部署服务，为 Ubuntu、Debian、Alpine、CentOS 和 Dockerfile 构建配置缓存，以及调整镜像、处理大文件下载、限制访问和从老版本升级。",
+          "link": "https://soulteary.com/2026/11/30/linux-package-download-acceleration-practice-apt-proxy-s3-cache-and-offline-repository.html",
+          "publishedOn": "2026-11-30T15:44:00.000Z",
+          "wordCount": null,
+          "title": "Linux 软件包下载加速实践：APT Proxy、S3 缓存与离线仓库",
+          "imageUrl": null
+        },
+        {
           "id": "https://soulteary.com/2026/10/07/ubuntu-cloud-server-practice-secure-file-storage-downloads-and-code-hosting.html",
           "author": "苏洋(soulteary)",
           "description": "记录在 Ubuntu 26.04 云服务器上使用 Docker Compose 安全部署 OtterIO、Gitea 和 Traefik，搭建自主管理的图片存储、文件下载、S3 对象存储与代码托管服务。本文从运维账号、SSH、云防火墙、UFW、数据盘挂载和非 root 容器配置开始，介绍固定镜像摘要、文件方式加载凭据、HTTPS 与 DNS-01 证书、存储桶及最小权限账号、Gitea 初始化、CDN 缓存、资源监控、restic 异地加密备份、恢复演练和版本升级，并给出上线前的安全与功能检查清单。",
@@ -529,106 +545,6 @@
           "publishedOn": "2026-10-05T06:42:00.000Z",
           "wordCount": null,
           "title": "接力 MinIO：OtterIO 十月初维护记录",
-          "imageUrl": null
-        },
-        {
-          "id": "https://soulteary.com/2026/09/09/phorge-modernization-part-17-restore-simplified-chinese.html",
-          "author": "苏洋(soulteary)",
-          "description": "本文是“Phorge 现代化改造实战”系列第十七篇，记录把旧版简体中文翻译迁入当前 fork 的过程：新增 zh_CN 语言定义和约 2.7 万行翻译表，并接通设置页与请求运行时的加载逻辑。同时迁入 scripts/i18n 维护工具，用扫描缺失键、批量补键、在线模型翻译和占位符校验的流程持续维护翻译文件。",
-          "link": "https://soulteary.com/2026/09/09/phorge-modernization-part-17-restore-simplified-chinese.html",
-          "publishedOn": "2026-09-09T08:20:00.000Z",
-          "wordCount": null,
-          "title": "Phorge 现代化改造实战（十七）：恢复简体中文支持，用工具持续维护 2.7 万行翻译文件",
-          "imageUrl": null
-        },
-        {
-          "id": "https://soulteary.com/2026/09/09/phorge-modernization-part-16-database-introspection-in-gorge.html",
-          "author": "苏洋(soulteary)",
-          "description": "本文是“Phorge 现代化改造实战”系列第十六篇，记录用 gorge-db-api 接管节点健康、复制状态、结构差异和升级状态查询的过程：接口返回 200，PHP 却可能因为字段名不一致生成错误对象。r3 用 /api/db/meta 运行时握手、两仓共享标准 JSON 和跨仓测试建立契约，跨仓契约不能靠手工同步。",
-          "link": "https://soulteary.com/2026/09/09/phorge-modernization-part-16-database-introspection-in-gorge.html",
-          "publishedOn": "2026-09-09T03:20:00.000Z",
-          "wordCount": null,
-          "title": "Phorge 现代化改造实战（十六）：把数据库自省搬进 Gorge，跨仓契约不能靠手工同步",
-          "imageUrl": null
-        },
-        {
-          "id": "https://soulteary.com/2026/09/08/phorge-modernization-part-15-take-over-work-queue-with-go.html",
-          "author": "苏洋(soulteary)",
-          "description": "本文是“Phorge 现代化改造实战”系列第十五篇，记录用 gorge-taskqueue 和 gorge-worker 两个 Go 服务接管 Phorge 有状态的后台工作队列：继承队列的线协议，处理 ID 分配、活跃表、租约抢占、yield 和 Conduit 请求格式，并在停掉旧 taskmaster 后证明任务只由预期的消费者处理、新旧消费者不会互相抢任务。",
-          "link": "https://soulteary.com/2026/09/08/phorge-modernization-part-15-take-over-work-queue-with-go.html",
-          "publishedOn": "2026-09-08T07:30:00.000Z",
-          "wordCount": null,
-          "title": "Phorge 现代化改造实战（十五）：用 Go 接管 Phorge 工作队列，如何避免新旧消费者互相抢任务",
-          "imageUrl": null
-        },
-        {
-          "id": "https://soulteary.com/2026/09/08/phorge-modernization-part-14-unified-conduit-api-gateway.html",
-          "author": "苏洋(soulteary)",
-          "description": "本文是“Phorge 现代化改造实战”系列第十四篇，记录给 Go 服务建立一条统一、受控的 Phorge API 入口：gorge-conduit 接收其它 Go 服务的 ANY /api/:method，完成服务令牌认证和按 IP 限流，再转发给 Phorge 自带的 Conduit API。网关可以换框架，但对外的 Conduit 协议格式不能变。",
-          "link": "https://soulteary.com/2026/09/08/phorge-modernization-part-14-unified-conduit-api-gateway.html",
-          "publishedOn": "2026-09-08T06:20:00.000Z",
-          "wordCount": null,
-          "title": "Phorge 现代化改造实战（十四）：为 Go 服务建立统一的 Phorge API 入口，网关可以换框架，Conduit 协议不能变",
-          "imageUrl": null
-        },
-        {
-          "id": "https://soulteary.com/2026/09/08/phorge-modernization-part-13-integrate-six-external-services.html",
-          "author": "苏洋(soulteary)",
-          "description": "本文是“Phorge 现代化改造实战”系列第十三篇，记录把 Phorge、六个 Gorge 服务及其数据库、搜索和邮件后端整体联通的过程：容器 Up、/healthz 200、/readyz 正常都不代表业务已经切换，按“运行、可达、就绪、被选中、业务生效”五个阶段逐层确认才算真的接上。",
-          "link": "https://soulteary.com/2026/09/08/phorge-modernization-part-13-integrate-six-external-services.html",
-          "publishedOn": "2026-09-08T05:10:00.000Z",
-          "wordCount": null,
-          "title": "Phorge 现代化改造实战（十三）：联调六项外部服务，容器在运行，不代表业务已经切换",
-          "imageUrl": null
-        },
-        {
-          "id": "https://soulteary.com/2026/09/08/phorge-modernization-part-12-elasticsearch-version-compatibility.html",
-          "author": "苏洋(soulteary)",
-          "description": "本文是“Phorge 现代化改造实战”系列第十二篇，记录一次只有接上真实 Elasticsearch 和 Meilisearch 才暴露的搜索故障：ES 7.17 建索引报 mapper_parsing_exception、Meilisearch 因属性不可筛选返回 400。核心结论是版本配置决定整个索引结构，单元测试证明程序发出了自认为正确的请求，真实后端仍可能拒绝。",
-          "link": "https://soulteary.com/2026/09/08/phorge-modernization-part-12-elasticsearch-version-compatibility.html",
-          "publishedOn": "2026-09-08T03:20:00.000Z",
-          "wordCount": null,
-          "title": "Phorge 现代化改造实战（十二）：兼容 Elasticsearch 5、6、7，版本配置决定整个索引结构",
-          "imageUrl": null
-        },
-        {
-          "id": "https://soulteary.com/2026/09/08/phorge-modernization-part-11-upgrade-http-framework.html",
-          "author": "苏洋(soulteary)",
-          "description": "本文是“Phorge 现代化改造实战”系列第十一篇，记录把六个 Gorge 服务共享的 HTTP 底座从 Echo v4 迁到 Fiber v3、WebSocket 从 gorilla 换到 gofiber 的过程：接口、状态码、错误码、探针和协议都不能变，用“测试只升不降”守住那些反直觉的兼容语义。",
-          "link": "https://soulteary.com/2026/09/08/phorge-modernization-part-11-upgrade-http-framework.html",
-          "publishedOn": "2026-09-08T02:30:00.000Z",
-          "wordCount": null,
-          "title": "Phorge 现代化改造实战（十一）：升级 Gorge 的 HTTP 框架，接口没变，行为也不能变",
-          "imageUrl": null
-        },
-        {
-          "id": "https://soulteary.com/2026/09/07/phorge-modernization-part-10-migrate-webhook-delivery.html",
-          "author": "苏洋(soulteary)",
-          "description": "本文是“Phorge 现代化改造实战”系列第十篇，记录把 Webhook 投递迁进 `gorge-webhook` 的过程。这次调用方向反了过来：Go 直接轮询 Phorge 的队列表，所以要先用乐观抢占、接管开关和只读诊断接口，把“只投递一次”变成可以证明的结果。",
-          "link": "https://soulteary.com/2026/09/07/phorge-modernization-part-10-migrate-webhook-delivery.html",
-          "publishedOn": "2026-09-07T05:50:00.000Z",
-          "wordCount": null,
-          "title": "Phorge 现代化改造实战（十）：迁移 Webhook 投递服务，先解决重复投递",
-          "imageUrl": null
-        },
-        {
-          "id": "https://soulteary.com/2026/09/07/phorge-modernization-part-9-migrate-file-storage.html",
-          "author": "苏洋(soulteary)",
-          "description": "本文是“Phorge 现代化改造实战”系列第九篇，记录把 `gorge-file-storage` 迁进单仓库、接上 MySQL、本地磁盘和 S3 三个后端的过程：Phorge 管元数据、Gorge 只管字节，以及为什么保留 8MB 上限反而能稳定处理更大的文件。",
-          "link": "https://soulteary.com/2026/09/07/phorge-modernization-part-9-migrate-file-storage.html",
-          "publishedOn": "2026-09-07T05:15:00.000Z",
-          "wordCount": null,
-          "title": "Phorge 现代化改造实战（九）：迁移文件存储，写得进去也要读得回来",
-          "imageUrl": null
-        },
-        {
-          "id": "https://soulteary.com/2026/09/07/phorge-modernization-part-8-migrate-search-service.html",
-          "author": "苏洋(soulteary)",
-          "description": "本文是“Phorge 现代化改造实战”系列第八篇，记录把 `gorge-search` 迁进单仓库并替换一个已经有存量索引的实现：字段名要逐字符一致、mapping 改了必须重建索引、`/readyz` 到底承诺什么，以及 failover 该由谁负责。",
-          "link": "https://soulteary.com/2026/09/07/phorge-modernization-part-8-migrate-search-service.html",
-          "publishedOn": "2026-09-07T04:35:00.000Z",
-          "wordCount": null,
-          "title": "Phorge 现代化改造实战（八）：迁移搜索服务，写进索引不等于搜得到",
           "imageUrl": null
         }
       ]
@@ -893,8 +809,68 @@
     {
       "title": "Ops doesn't need to work overtime~",
       "feedUrl": "https://nops.icu/feed/",
-      "siteUrl": "/",
+      "siteUrl": "https://nops.icu/",
       "articles": [
+        {
+          "id": "https://nops.icu/archives/286/",
+          "author": "季兴",
+          "description": "连续轮询 1,347 次之后，终于在 Google Colab 上抢到了一张 NVIDIA H100 80GB HBM3（SXM5 · 700W）。和此前测试的 G4（RTX PRO 6000 ...",
+          "link": "https://nops.icu/archives/286/",
+          "publishedOn": "2026-12-02T02:56:37.000Z",
+          "wordCount": null,
+          "title": "单卡 H100-80GB HBM3 推理实测：与 G4（Blackwell 96GB）、A100-40GB 同栈三卡横评",
+          "imageUrl": null
+        },
+        {
+          "id": "https://nops.icu/archives/285/",
+          "author": "季兴",
+          "description": "零外接零件 · iPhone 免装任何 App · 毫秒级纯硬件响应 · 成本约 ¥45平时在工位用 Mac，总有几个不大不小但天天烦人的痛点：起身去倒水、上厕所，总忘了按 Ctrl + Cmd...",
+          "link": "https://nops.icu/archives/285/",
+          "publishedOn": "2026-11-26T07:35:00.000Z",
+          "wordCount": null,
+          "title": "50块的ESP32-S3，人走自动锁屏、靠近无感解锁、重启免敲密码",
+          "imageUrl": null
+        },
+        {
+          "id": "https://nops.icu/archives/284/",
+          "author": "季兴",
+          "description": "建立一套最简、可跨机型复用的文生文（LLM）推理基准——不搞花哨指标，只测最贴近生产的两件事：高并发吞吐（c = 1 / 4 / 16 / 32） 和 长上下文 Prefill / Decode...",
+          "link": "https://nops.icu/archives/284/",
+          "publishedOn": "2026-11-26T01:55:00.000Z",
+          "wordCount": null,
+          "title": "Qwen3 vs GLM-4 推理横评：A100-40GB 对比 RTX PRO 6000 Blackwell 96GB",
+          "imageUrl": null
+        },
+        {
+          "id": "https://nops.icu/archives/283/",
+          "author": "季兴",
+          "description": "开源视频生成走到今天，5 秒“动图级”短片已经不够看了——真正考验底座功力的，是 15 秒长时序、多镜头切镜、人物一致性 + 中英文口型对白同步。这次直接拉起一台G4（NVIDIA RTX PR...",
+          "link": "https://nops.icu/archives/283/",
+          "publishedOn": "2026-11-25T12:02:00.000Z",
+          "wordCount": null,
+          "title": "LTX-2.5 硬刚 MiniMax-H3，中英文情话谁更像真电影？",
+          "imageUrl": null
+        },
+        {
+          "id": "https://nops.icu/archives/282/",
+          "author": "季兴",
+          "description": "此前在《实测 MiniMax-H3-Image，还是王炸？》里，我们用一台 512GB 统一内存的 Mac Studio（M3 Ultra） 全量生吞了 MiniMax-H3-Image、Z-I...",
+          "link": "https://nops.icu/archives/282/",
+          "publishedOn": "2026-11-25T09:15:00.000Z",
+          "wordCount": null,
+          "title": "RTX PRO 6000 vs A100 vs Mac Studio M3 Ultra，2K 生图干进 4.5 秒",
+          "imageUrl": null
+        },
+        {
+          "id": "https://nops.icu/archives/280/",
+          "author": "季兴",
+          "description": "MiniMax 刚开源旗舰生图底座 MiniMax-H3-Image：33.1B 剪枝版 DiT 搭一颗 Qwen3-VL-32B 视觉语言编码器，纯原生 BF16 权重占了整整 92.91 G...",
+          "link": "https://nops.icu/archives/280/",
+          "publishedOn": "2026-11-10T07:14:00.000Z",
+          "wordCount": null,
+          "title": "实测 MiniMax-H3-Image，还是王炸？",
+          "imageUrl": null
+        },
         {
           "id": "https://nops.icu/archives/258/",
           "author": "季兴",
@@ -923,16 +899,6 @@
           "publishedOn": "2026-09-11T02:17:00.000Z",
           "wordCount": null,
           "title": "260911大模型 AIOps 诊断能力排行榜",
-          "imageUrl": null
-        },
-        {
-          "id": "https://nops.icu/archives/252/",
-          "author": "季兴",
-          "description": "直接上结果，体感非常快，相比deepseek-v4-flash并发成功/请求错误总tok/s输出tok/sTTFT中位/P95延迟中位/P95>60s>100s3264/640384...",
-          "link": "https://nops.icu/archives/252/",
-          "publishedOn": "2026-08-19T02:45:00.000Z",
-          "wordCount": null,
-          "title": "L20实测Qwen3.8-27B",
           "imageUrl": null
         }
       ]
@@ -1032,6 +998,106 @@
       "feedUrl": "https://www.virtualizationhowto.com/feed/",
       "siteUrl": "https://www.virtualizationhowto.com/",
       "articles": [
+        {
+          "id": "https://www.virtualizationhowto.com/?p=318022",
+          "author": "Brandon Lee",
+          "description": "Man it has been a wild ride year for Proxmox VE Server, in a good way. There have just been so many developments across the board. It has been hard…\nThe post The 7 Best Proxmox Features That Landed in 2026 for Your Home Lab appeared first on Virtualization Howto.",
+          "link": "https://www.virtualizationhowto.com/2026/12/the-7-best-proxmox-features-that-landed-in-2026-for-your-home-lab/",
+          "publishedOn": "2026-12-08T12:42:00.000Z",
+          "wordCount": null,
+          "title": "The 7 Best Proxmox Features That Landed in 2026 for Your Home Lab",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.virtualizationhowto.com/?p=317969",
+          "author": "Brandon Lee",
+          "description": "You may say, hasn’t Docker always been serious about virtualization? After all they have used Hyper-V, WSL, etc over the years for running containers. Yes they have. But in case…\nThe post Docker VMM Is Here. Did Docker Just Build Its Own Hypervisor? appeared first on Virtualization Howto.",
+          "link": "https://www.virtualizationhowto.com/2026/12/docker-vmm-is-here-did-docker-just-build-its-own-hypervisor/",
+          "publishedOn": "2026-12-07T12:45:00.000Z",
+          "wordCount": null,
+          "title": "Docker VMM Is Here. Did Docker Just Build Its Own Hypervisor?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.virtualizationhowto.com/?p=317915",
+          "author": "Brandon Lee",
+          "description": "There is a question a lot of us have been asking since the VMware by Broadcom meltdown and that has driven us to look for the alternative solutions out there…\nThe post Can You Leave VMware for Nutanix Element and Keep Your Storage Array? appeared first on Virtualization Howto.",
+          "link": "https://www.virtualizationhowto.com/2026/12/can-you-leave-vmware-for-nutanix-element-and-keep-your-storage-array/",
+          "publishedOn": "2026-12-06T12:48:00.000Z",
+          "wordCount": null,
+          "title": "Can You Leave VMware for Nutanix Element and Keep Your Storage Array?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.virtualizationhowto.com/?p=317885",
+          "author": "Brandon Lee",
+          "description": "It is highly likely that you have been hearing all of the news lately with AI accelerating everything when it comes to security and when it comes to “breaking” security…\nThe post WireGuard v2 Is Coming. What Happens to Your Home Lab VPN? appeared first on Virtualization Howto.",
+          "link": "https://www.virtualizationhowto.com/2026/12/wireguard-v2-is-coming-what-happens-to-your-home-lab-vpn/",
+          "publishedOn": "2026-12-05T12:47:00.000Z",
+          "wordCount": null,
+          "title": "WireGuard v2 Is Coming. What Happens to Your Home Lab VPN?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.virtualizationhowto.com/?p=317851",
+          "author": "Brandon Lee",
+          "description": "Man it has been a week! Proxmox has had a LOT of major wins this week and definitely has led to a LOT of things that you can try as…\nThe post 6 Home Lab Projects to Try This Weekend: December 4, 2026 appeared first on Virtualization Howto.",
+          "link": "https://www.virtualizationhowto.com/2026/12/6-home-lab-projects-to-try-this-weekend-december-4-2026/",
+          "publishedOn": "2026-12-04T12:48:00.000Z",
+          "wordCount": null,
+          "title": "6 Home Lab Projects to Try This Weekend: December 4, 2026",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.virtualizationhowto.com/?p=317822",
+          "author": "Brandon Lee",
+          "description": "For many of us, since we have left VMware in our home lab or even production environments, we have been looking for a suitable replacement for what we are used…\nThe post Proxmox Datacenter Manager 1.2 Is Here. Can It Now Be Your Main Proxmox Interface? appeared first on Virtualization Howto.",
+          "link": "https://www.virtualizationhowto.com/2026/12/proxmox-datacenter-manager-1-2-is-here-can-it-now-be-your-main-proxmox-interface/",
+          "publishedOn": "2026-12-03T12:47:00.000Z",
+          "wordCount": null,
+          "title": "Proxmox Datacenter Manager 1.2 Is Here. Can It Now Be Your Main Proxmox Interface?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.virtualizationhowto.com/?p=317798",
+          "author": "Brandon Lee",
+          "description": "Most who are thinking about building a Proxmox cluster think about the storage technology they will be using in their cluster. For me, when I built out my Proxmox mini…\nThe post Proxmox Made Its TrueNAS Partnership Official. Why It Matters for Your Home Lab appeared first on Virtualization Howto.",
+          "link": "https://www.virtualizationhowto.com/2026/12/proxmox-made-its-truenas-partnership-official-why-it-matters-for-your-home-lab/",
+          "publishedOn": "2026-12-02T12:45:00.000Z",
+          "wordCount": null,
+          "title": "Proxmox Made Its TrueNAS Partnership Official. Why It Matters for Your Home Lab",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.virtualizationhowto.com/?p=317753",
+          "author": "Brandon Lee",
+          "description": "I have had a new Minisforum MS-03 that I tested just a few months back that has been on my test bench for a while. I was super intrigued on…\nThe post I Replaced One Host in My Proxmox Cluster. Here’s What Broke. appeared first on Virtualization Howto.",
+          "link": "https://www.virtualizationhowto.com/2026/12/i-replaced-one-host-in-my-proxmox-cluster-heres-what-broke/",
+          "publishedOn": "2026-12-01T12:48:00.000Z",
+          "wordCount": null,
+          "title": "I Replaced One Host in My Proxmox Cluster. Here’s What Broke.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.virtualizationhowto.com/?p=317710",
+          "author": "Brandon Lee",
+          "description": "Like most, I have been through the journey of moving my VMs that I use for my production home lab off of VMware and over to Proxmox. However, in case…\nThe post Microsoft Finally Gave Hyper‑V the Interface It Always Needed appeared first on Virtualization Howto.",
+          "link": "https://www.virtualizationhowto.com/2026/11/microsoft-finally-gave-hyper-v-the-interface-it-always-needed/",
+          "publishedOn": "2026-11-30T12:45:00.000Z",
+          "wordCount": null,
+          "title": "Microsoft Finally Gave Hyper‑V the Interface It Always Needed",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.virtualizationhowto.com/?p=317690",
+          "author": "Brandon Lee",
+          "description": "Besides Proxmox, there is probably one tool that we use in our home labs more than any other tool and that is Docker. Most of us run docker and docker…\nThe post Docker Is Changing Direction. Is It Time to Switch to Podman? appeared first on Virtualization Howto.",
+          "link": "https://www.virtualizationhowto.com/2026/11/docker-is-changing-direction-is-it-time-to-switch-to-podman/",
+          "publishedOn": "2026-11-29T12:50:00.000Z",
+          "wordCount": null,
+          "title": "Docker Is Changing Direction. Is It Time to Switch to Podman?",
+          "imageUrl": null
+        },
         {
           "id": "https://www.virtualizationhowto.com/?p=317121",
           "author": "Brandon Lee",
@@ -1421,136 +1487,6 @@
           "wordCount": null,
           "title": "If I Had 2 Hours for My Home Lab This Weekend, I’d Do These 7 Things",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=315569",
-          "author": "Brandon Lee",
-          "description": "Proxmox is really good with all types of storage and I have used it as a dedicated NAS appliance many times. I have used dedicated NAS devices. I have also…\nThe post I Turned My Proxmox Server Into a NAS Without Installing TrueNAS appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/09/i-turned-my-proxmox-server-into-a-nas-without-installing-truenas/",
-          "publishedOn": "2026-09-10T12:46:18.000Z",
-          "wordCount": null,
-          "title": "I Turned My Proxmox Server Into a NAS Without Installing TrueNAS",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=315484",
-          "author": "Brandon Lee",
-          "description": "Many home labbers are starting to experiment with AI in the home lab and are using things like GPU passthrough on their Proxmox hosts. But passthrough is not just something…\nThe post I Changed How I Do GPU Passthrough in Proxmox After Finding This Feature appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/09/i-changed-how-i-do-gpu-passthrough-in-proxmox-after-finding-this-feature/",
-          "publishedOn": "2026-09-09T12:43:14.000Z",
-          "wordCount": null,
-          "title": "I Changed How I Do GPU Passthrough in Proxmox After Finding This Feature",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=315503",
-          "author": "Brandon Lee",
-          "description": "If you have spent a lot of time over the years building redundancy into your home lab, you probably have looked at many of the same layers that I have.…\nThe post I Was Running Redundant VMs on the Same Proxmox Host Without Realizing It appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/09/i-was-running-redundant-vms-on-the-same-proxmox-host-without-realizing-it/",
-          "publishedOn": "2026-09-08T12:19:53.000Z",
-          "wordCount": null,
-          "title": "I Was Running Redundant VMs on the Same Proxmox Host Without Realizing It",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=315487",
-          "author": "Brandon Lee",
-          "description": "Just when we thought that Broadcom wouldn’t be able to slow down customers moving off of vSphere to another platform. They may just now have done something that will have…\nThe post Leaving VMware Just Got Harder After Broadcom Pulled VDDK Downloads appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/09/leaving-vmware-just-got-harder-after-broadcom-pulled-vddk-downloads/",
-          "publishedOn": "2026-09-07T12:07:37.000Z",
-          "wordCount": null,
-          "title": "Leaving VMware Just Got Harder After Broadcom Pulled VDDK Downloads",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=315436",
-          "author": "Brandon Lee",
-          "description": "I have been pretty focused on automation in the home lab. But there is also mindset changes I needed to make to keep from having to baby sit my lab…\nThe post 7 Weekend Projects That Make Your Home Lab Less Dependent on You appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/09/7-weekend-projects-that-make-your-home-lab-less-dependent-on-you/",
-          "publishedOn": "2026-09-06T12:32:10.000Z",
-          "wordCount": null,
-          "title": "7 Weekend Projects That Make Your Home Lab Less Dependent on You",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=314931",
-          "author": "Brandon Lee",
-          "description": "I have covered a lot of different angles on home lab backups. For the most part though, these are around the hypervisor, virtual machines on a Proxmox server, and persistent…\nThe post I Built a Server That Catches Every Change on My Home Lab Network appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/08/i-built-a-server-that-catches-every-change-on-my-home-lab-network/",
-          "publishedOn": "2026-08-22T12:19:43.000Z",
-          "wordCount": null,
-          "title": "I Built a Server That Catches Every Change on My Home Lab Network",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=314887",
-          "author": "Brandon Lee",
-          "description": "A fresh installation of Proxmox is very complete out of the box and you definitely won’t have any problems with your server just sticking with the default installation. However, there…\nThe post 7 Things I’d Install First on a Brand-New Proxmox Server This Weekend appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/08/7-things-id-install-first-on-a-brand-new-proxmox-server-this-weekend/",
-          "publishedOn": "2026-08-21T12:19:39.000Z",
-          "wordCount": null,
-          "title": "7 Things I’d Install First on a Brand-New Proxmox Server This Weekend",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=314859",
-          "author": "Brandon Lee",
-          "description": "It is amazing to me just how much things have changed just in the last couple of years. Not even more than that. We have seen a major hypervisor basically…\nThe post 8 Home Lab Things I Stopped Doing the Old Way appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/08/8-home-lab-things-i-stopped-doing-the-old-way/",
-          "publishedOn": "2026-08-20T11:46:25.000Z",
-          "wordCount": null,
-          "title": "8 Home Lab Things I Stopped Doing the Old Way",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=314795",
-          "author": "Brandon Lee",
-          "description": "Well, if you have received a message in your Proxmox VE Server version 8 webUI telling you that Proxmox VE 8 is no longer supported, you are not the only…\nThe post Still Running Proxmox VE 8? Here’s What You Need to Do Before End of Life appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/08/still-running-proxmox-ve-8-heres-what-you-need-to-do-before-end-of-life/",
-          "publishedOn": "2026-08-19T11:52:41.000Z",
-          "wordCount": null,
-          "title": "Still Running Proxmox VE 8? Here’s What You Need to Do Before End of Life",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=314745",
-          "author": "Brandon Lee",
-          "description": "When it comes to free and open source firewalls in the home lab, there are a few choices, but many home labbers tend to settle on OPNsense for its wide…\nThe post 9 OPNsense Settings I Change for Every Home Lab Firewall appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/08/9-opnsense-settings-i-change-for-every-home-lab-firewall/",
-          "publishedOn": "2026-08-18T12:15:15.000Z",
-          "wordCount": null,
-          "title": "9 OPNsense Settings I Change for Every Home Lab Firewall",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=314672",
-          "author": "Brandon Lee",
-          "description": "If you have been following my blog lately, I recently installed the announced Proxmox AR64 build on my Raspberry Pi 5 8GB in the home lab. However, with that setup,…\nThe post I Got Proxmox VE 9 Working on Raspberry Pi 5 With NVMe Boot and the Onboard NIC appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/08/i-got-proxmox-ve-9-working-on-raspberry-pi-5-with-nvme-boot-and-the-onboard-nic/",
-          "publishedOn": "2026-08-17T12:26:33.000Z",
-          "wordCount": null,
-          "title": "I Got Proxmox VE 9 Working on Raspberry Pi 5 With NVMe Boot and the Onboard NIC",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=314623",
-          "author": "Brandon Lee",
-          "description": "One of the exciting bits about AI and using it with infrastructure is that you can use what is known as MCP servers that allow you to have an easy…\nThe post Could This Be the Easiest Way to Run MCP Servers in Your Home Lab? appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/08/could-this-be-the-easiest-way-to-run-mcp-servers-in-your-home-lab/",
-          "publishedOn": "2026-08-15T11:31:34.000Z",
-          "wordCount": null,
-          "title": "Could This Be the Easiest Way to Run MCP Servers in Your Home Lab?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=314593",
-          "author": "Brandon Lee",
-          "description": "It is that time of year again where school is starting for the kiddos and everyone is talking about back to school. If you have a home lab there is…\nThe post Back to Home Lab School 2026: 7 Learning Projects to Start This Weekend appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/08/back-to-home-lab-school-2026-7-learning-projects-to-start-this-weekend/",
-          "publishedOn": "2026-08-14T12:21:42.000Z",
-          "wordCount": null,
-          "title": "Back to Home Lab School 2026: 7 Learning Projects to Start This Weekend",
-          "imageUrl": null
         }
       ]
     },
@@ -1559,6 +1495,606 @@
       "feedUrl": "https://collabnix.com/feed/",
       "siteUrl": "https://collabnix.com",
       "articles": [
+        {
+          "id": "https://collabnix.com/prompt-engineering-guide-best-practices-for-chatgpt-claude-and-gemini/",
+          "author": "Collabnix Team",
+          "description": "Master the art of prompt engineering for AI models like ChatGPT, Claude, and Gemini, and optimize interactions through strategic linguistic techniques.",
+          "link": "https://collabnix.com/prompt-engineering-guide-best-practices-for-chatgpt-claude-and-gemini/",
+          "publishedOn": "2026-12-08T11:04:21.000Z",
+          "wordCount": null,
+          "title": "Prompt Engineering Guide: Best Practices for ChatGPT, Claude, and Gemini",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-sandboxes-sdk-mcp-gateway-cloud-sandbox-typescript/",
+          "author": "Collabnix Team",
+          "description": "Use the Docker Sandboxes TypeScript SDK to launch a Claude Code agent in a Cloud Sandbox with a managed MCP gateway, add Docker MCP Catalog servers, and handle server sign-in, all from one provisioning script.",
+          "link": "https://collabnix.com/docker-sandboxes-sdk-mcp-gateway-cloud-sandbox-typescript/",
+          "publishedOn": "2026-12-07T15:15:12.000Z",
+          "wordCount": null,
+          "title": "Docker Sandboxes SDK: Give a Cloud Sandbox Agent an MCP Gateway in TypeScript",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/openclaw-vs-semantic-kernel-which-framework-fits-your-use-case/",
+          "author": "Collabnix Team",
+          "description": "Explore the strengths and weaknesses of OpenClaw and Semantic Kernel to determine which AI framework aligns with your project's needs.",
+          "link": "https://collabnix.com/openclaw-vs-semantic-kernel-which-framework-fits-your-use-case/",
+          "publishedOn": "2026-12-07T08:42:27.000Z",
+          "wordCount": null,
+          "title": "OpenClaw vs Semantic Kernel: Which Framework Fits Your Use Case?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/customize-docker-sandboxes-kits-playwright-mixin-codex/",
+          "author": "Collabnix Team",
+          "description": "A hands-on walkthrough of Docker's new Customize your sandbox with kits guide: give a sandboxed agent a real headless browser with the sbx/playwright mixin, review what a kit requests, and swap Claude Code for Codex without losing your tools.",
+          "link": "https://collabnix.com/customize-docker-sandboxes-kits-playwright-mixin-codex/",
+          "publishedOn": "2026-12-07T04:45:30.000Z",
+          "wordCount": null,
+          "title": "Customize Docker Sandboxes with Kits: Add a Playwright Browser Mixin and Swap Claude Code for Codex",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76724",
+          "author": "Collabnix Team",
+          "description": "Kubernetes 1.38 adds an alpha per-pod PID limit (PerPodPIDLimit). We explain the rules from the source, show the shared PID budget hands-on with Docker cgroups, and share a tested YAML checker.",
+          "link": "https://collabnix.com/kubernetes-1-38-per-pod-pid-limit/",
+          "publishedOn": "2026-12-07T04:44:32.000Z",
+          "wordCount": null,
+          "title": "Kubernetes 1.38: Limit Processes per Pod with spec.resources.limits.pids",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76722",
+          "author": "Collabnix Team",
+          "description": "Before Docker 29.10, docker compose --version printed the Docker CLI version and exited 0 even when the Compose plugin was missing. Here is the test, the fix, and a safer check.",
+          "link": "https://collabnix.com/docker-compose-version-check-missing-plugin-docker-29-10/",
+          "publishedOn": "2026-12-07T04:43:03.000Z",
+          "wordCount": null,
+          "title": "Your “docker compose –version” Check May Be Lying to You (Fixed in Docker 29.10)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/containerizing-openclaw-ai-agents-with-docker-a-comprehensive-guide/",
+          "author": "Collabnix Team",
+          "description": "Learn how to containerize your AI agent workflows with OpenClaw and Docker, bringing consistency and scalability to your deployment process.",
+          "link": "https://collabnix.com/containerizing-openclaw-ai-agents-with-docker-a-comprehensive-guide/",
+          "publishedOn": "2026-12-06T07:55:59.000Z",
+          "wordCount": null,
+          "title": "Containerizing OpenClaw AI Agents with Docker: A Comprehensive Guide",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/building-an-ai-coding-agent-for-writing-and-testing-code/",
+          "author": "Collabnix Team",
+          "description": "Explore the creation of AI coding agents capable of writing and testing code autonomously, streamlining the software development process.",
+          "link": "https://collabnix.com/building-an-ai-coding-agent-for-writing-and-testing-code/",
+          "publishedOn": "2026-12-05T08:10:01.000Z",
+          "wordCount": null,
+          "title": "Building an AI Coding Agent for Writing and Testing Code",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-sandboxes-0-55-0-upgrade-guide/",
+          "author": "Collabnix Team",
+          "description": "Docker Sandboxes v0.55.0 drops several environment variable overrides, tightens custom secret and credential rules, and adds image pruning, host commit fetching and page-size control. This runbook walks through each upgrade step with verified sbx commands.",
+          "link": "https://collabnix.com/docker-sandboxes-0-55-0-upgrade-guide/",
+          "publishedOn": "2026-12-03T11:00:10.000Z",
+          "wordCount": null,
+          "title": "Upgrading to Docker Sandboxes v0.55.0: Settings Migration, Custom Secret Headers, Image Pruning, Clone-Mode Fetch and Page Sizes",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-sandboxes-reusable-agent-skills-mixin-kit/",
+          "author": "Collabnix Team",
+          "description": "Package a team convention as an agent skill inside a Docker Sandboxes mixin kit, validate it with docker buildx, and run it with Claude Code or Codex using sbx run --kit.",
+          "link": "https://collabnix.com/docker-sandboxes-reusable-agent-skills-mixin-kit/",
+          "publishedOn": "2026-12-03T10:49:17.000Z",
+          "wordCount": null,
+          "title": "Give Your Agents Reusable Skills in Docker Sandboxes: agent-skill@1, agent-context@1 and a Validated Mixin Kit",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-sandbox-kits-configurable-kit-arguments/",
+          "author": "Collabnix Team",
+          "description": "Turn one Docker Sandboxes v3 kit into a reusable, team-agnostic kit with kit arguments. We walk through required, default, enum and pattern constraints, --kit-arg and args files, sbxenv entries, build-phase arguments and kit sets.",
+          "link": "https://collabnix.com/docker-sandbox-kits-configurable-kit-arguments/",
+          "publishedOn": "2026-12-03T07:33:20.000Z",
+          "wordCount": null,
+          "title": "Make Docker Sandbox Kits Configurable: Kit Arguments, Enum and Pattern Guards, Args Files, sbxenv and Kit Sets",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/how-to-run-gpu-workloads-on-kubernetes-with-nvidia-a-comprehensive-guide/",
+          "author": "Collabnix Team",
+          "description": "Learn how to run GPU workloads on Kubernetes using NVIDIA tools, enabling efficient high-performance computing for AI and ML applications.",
+          "link": "https://collabnix.com/how-to-run-gpu-workloads-on-kubernetes-with-nvidia-a-comprehensive-guide/",
+          "publishedOn": "2026-12-02T21:48:21.000Z",
+          "wordCount": null,
+          "title": "How to Run GPU Workloads on Kubernetes with NVIDIA: A Comprehensive Guide",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/intellicredence-gitex-dubai-2026/",
+          "author": "Simran Agarwal",
+          "description": "Intellicredence will exhibit at Expand North Star, part of GITEX Dubai 2026, from 8 to 10 December 2026 at the Dubai Exhibition Centre, Expo City Dubai. The company will showcase IntelliConvene, an Event Management OS, and IntelliPearl, an intelligent HRMS, at Stand H43-P117 in Hall 43. The Intellicredence GITEX Dubai 2026 presence reflects the company’s […]",
+          "link": "https://collabnix.com/intellicredence-gitex-dubai-2026/",
+          "publishedOn": "2026-12-02T02:35:47.000Z",
+          "wordCount": null,
+          "title": "Intellicredence to Exhibit IntelliConvene and IntelliPearl at Expand North Star, GITEX Dubai 2026",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/how-to-build-a-full-stack-app-with-claude-code-step-by-step-tutorial/",
+          "author": "Collabnix Team",
+          "description": "Learn how to efficiently build a full-stack application using Claude Code, the AI-powered coding assistant, with step-by-step instructions. Perfect for developers navigating complex codebases.",
+          "link": "https://collabnix.com/how-to-build-a-full-stack-app-with-claude-code-step-by-step-tutorial/",
+          "publishedOn": "2026-12-01T16:22:30.000Z",
+          "wordCount": null,
+          "title": "How to Build a Full-Stack App with Claude Code: Step-by-Step Tutorial",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/how-to-roll-out-ai-coding-agents-without-losing-your-team/",
+          "author": "Tanvir Kour",
+          "description": "A human factors checklist for DevOps leads: decide where saved time goes, give engineers the right to stop agent output, design for fear, and measure outcomes instead of hours saved.",
+          "link": "https://collabnix.com/how-to-roll-out-ai-coding-agents-without-losing-your-team/",
+          "publishedOn": "2026-11-29T07:08:06.000Z",
+          "wordCount": null,
+          "title": "How to Roll Out AI Coding Agents Without Losing Your Team?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76659",
+          "author": "Tanvir Kour",
+          "description": "Artificial intelligence has become an integral part of enterprise technology, helping organizations improve productivity, automate processes, and make better use of business data. While generative AI introduced new possibilities for content creation and information processing, agentic AI takes these capabilities further by enabling intelligent systems to make decisions and execute tasks autonomously. Businesses exploring this […]",
+          "link": "https://collabnix.com/from-generative-ai-to-agentic-ai-the-evolution-of-intelligent-enterprise-systems/",
+          "publishedOn": "2026-11-29T07:05:37.000Z",
+          "wordCount": null,
+          "title": "From Generative AI to Agentic AI: The Evolution of Intelligent Enterprise Systems",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/exploring-10-real-world-use-cases-for-openclaw-ai-agents-in-2026/",
+          "author": "Collabnix Team",
+          "description": "Discover how OpenClaw AI agents are being utilized in cutting-edge applications such as autonomous navigation and healthcare diagnostics, transforming industries with dynamic, intelligent systems.",
+          "link": "https://collabnix.com/exploring-10-real-world-use-cases-for-openclaw-ai-agents-in-2026/",
+          "publishedOn": "2026-11-25T08:56:44.000Z",
+          "wordCount": null,
+          "title": "Exploring 10 Real-World Use Cases for OpenClaw AI Agents in 2026",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/mastering-lora-for-llm-fine-tuning-a-comprehensive-guide/",
+          "author": "Collabnix Team",
+          "description": "Learn how to efficiently fine-tune large language models with the Low-Rank Adaptation (LoRA) technique using Python. This guide offers step-by-step instructions to enhance your LLM's performance with minimal resource usage.",
+          "link": "https://collabnix.com/mastering-lora-for-llm-fine-tuning-a-comprehensive-guide/",
+          "publishedOn": "2026-11-23T07:57:31.000Z",
+          "wordCount": null,
+          "title": "Mastering LoRA for LLM Fine-Tuning: A Comprehensive Guide",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-agentic-platform-get-started-cloud-sandboxes/",
+          "author": "Collabnix Team",
+          "description": "A hands-on walkthrough of Docker Agentic Platform: launch a Claude Code or Shell kit cloud sandbox, review and build an inventory-app service, preview it on a public port, and manage timers, billing and quotas.",
+          "link": "https://collabnix.com/docker-agentic-platform-get-started-cloud-sandboxes/",
+          "publishedOn": "2026-11-22T16:33:52.000Z",
+          "wordCount": null,
+          "title": "Get Started with Docker Agentic Platform: Agent Reviews, In-Sandbox Docker Builds, Public Port Previews and Cleanup in Docker Cloud Sandboxes",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76615",
+          "author": "Ajeet Raina",
+          "description": "Docker Sandboxes (sbx v0.54.0) runs on an 8 GB Raspberry Pi 5: local microVMs start, run Docker inside themselves and enforce a network policy. Here is what worked, timings, and things to watch.",
+          "link": "https://collabnix.com/running-docker-sandboxes-on-raspberry-pi-5/",
+          "publishedOn": "2026-11-22T10:44:00.000Z",
+          "wordCount": null,
+          "title": "Running Docker Sandboxes on Raspberry Pi 5",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/publish-share-docker-sandbox-kits-buildx-kit-tck-signing-github-actions/",
+          "author": "Collabnix Team",
+          "description": "Turn a local Docker Sandbox kit into a versioned, signed OCI image your whole team can pin. This walkthrough publishes a v3 mixin with Buildx, validates it with kit-tck, enforces signatures and automates releases from GitHub Actions.",
+          "link": "https://collabnix.com/publish-share-docker-sandbox-kits-buildx-kit-tck-signing-github-actions/",
+          "publishedOn": "2026-11-21T03:16:52.000Z",
+          "wordCount": null,
+          "title": "Publish and Share Docker Sandbox Kits: Multi-Platform Buildx Images, kit-tck Validation, Signing and GitHub Actions Releases",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-sandboxes-proxy-managed-credentials-internal-api-kit/",
+          "author": "Collabnix Team",
+          "description": "Build a content-free v3 mixin kit that lets a sandboxed agent call an internal API while the real token stays on the host. Covers credential@1 injection, binding approval, and bounding requests with network-policy@2.",
+          "link": "https://collabnix.com/docker-sandboxes-proxy-managed-credentials-internal-api-kit/",
+          "publishedOn": "2026-11-20T16:25:21.000Z",
+          "wordCount": null,
+          "title": "Connect Docker Sandboxes to Internal APIs Without Exposing Tokens: Proxy-Managed Credentials, Bindings and network-policy@2",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/ai-agents-vs-chatbots-understanding-the-key-differences/",
+          "author": "Collabnix Team",
+          "description": "Discover the key differences between AI agents and chatbots, their applications, and why understanding these differences can impact your business decision-making process.",
+          "link": "https://collabnix.com/ai-agents-vs-chatbots-understanding-the-key-differences/",
+          "publishedOn": "2026-11-20T07:34:00.000Z",
+          "wordCount": null,
+          "title": "AI Agents vs Chatbots: Understanding the Key Differences",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/run-devin-cli-docker-sandboxes-sbx/",
+          "author": "Collabnix Team",
+          "description": "A hands-on guide to running Devin CLI inside Docker Sandboxes with sbx: one-time sign-in held on the host, project-level AGENTS.md, the shared skills store, clone mode reviews, templates, and what changes in Cloud Sandboxes.",
+          "link": "https://collabnix.com/run-devin-cli-docker-sandboxes-sbx/",
+          "publishedOn": "2026-11-19T16:28:22.000Z",
+          "wordCount": null,
+          "title": "Run Devin CLI in Docker Sandboxes: Proxy-Managed Sign-In, AGENTS.md Instructions, Shared Skills and Clone Mode Reviews",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76605",
+          "author": "Tanvir Kour",
+          "description": "Learn how Pollo AI helps e-commerce sellers create clear flash sale visuals with an AI poster generator and matching Amazon A+ content for product pages.",
+          "link": "https://collabnix.com/e-commerce-growth-hacks-using-an-ai-poster-generator-to-create-high-converting-flash-sale-visuals/",
+          "publishedOn": "2026-11-19T11:43:07.000Z",
+          "wordCount": null,
+          "title": "E-commerce Growth Hacks: Using an AI Poster Generator to Create High-Converting Flash Sale Visuals",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-agent-in-docker-sandboxes-sandbox-mode-allowlists-cloud-runs/",
+          "author": "Collabnix Team",
+          "description": "A hands-on guide to running Docker Agent inside Docker Sandboxes, from sbx run docker-agent and stored secrets to docker agent run --sandbox, auto-kits, persistent network allowlists and cloud runs.",
+          "link": "https://collabnix.com/docker-agent-in-docker-sandboxes-sandbox-mode-allowlists-cloud-runs/",
+          "publishedOn": "2026-11-19T09:15:02.000Z",
+          "wordCount": null,
+          "title": "Run Docker Agent in Docker Sandboxes: sbx run, Sandbox Mode, Auto-Kits, Network Allowlists and Cloud Runs",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/develop-remotely-docker-cloud-sandbox-vscode-cursor-ssh/",
+          "author": "Collabnix Team",
+          "description": "Keep code, toolchains and Docker builds inside a Docker Cloud Sandbox while VS Code or Cursor stays on your laptop. This walkthrough covers cloud SSH setup, public port previews, copying work out and stopping compute charges.",
+          "link": "https://collabnix.com/develop-remotely-docker-cloud-sandbox-vscode-cursor-ssh/",
+          "publishedOn": "2026-11-18T17:28:15.000Z",
+          "wordCount": null,
+          "title": "Develop Remotely in a Docker Cloud Sandbox: VS Code and Cursor over sbx_cloud SSH, In-Sandbox Docker Builds and Public Previews",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-sandboxes-local-to-cloud-handoff-sbx-move/",
+          "author": "Collabnix Team",
+          "description": "Prepare a task with Claude Code in a local Docker sandbox, move it to Docker Cloud Sandboxes with sbx move, let the agent finish while you are offline, then copy the results back and clean up the sandbox and its template.",
+          "link": "https://collabnix.com/docker-sandboxes-local-to-cloud-handoff-sbx-move/",
+          "publishedOn": "2026-11-18T08:24:32.000Z",
+          "wordCount": null,
+          "title": "Hand Off Local Agent Work to a Docker Cloud Sandbox: Mountless Prep, sbx move, Disconnected Runs and Template Cleanup",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/understanding-ai-embeddings-and-vector-search-for-beginners/",
+          "author": "Collabnix Team",
+          "description": "Explore the world of AI embeddings and vector search, learning how they transform massive data into actionable insights, driving intelligent systems.",
+          "link": "https://collabnix.com/understanding-ai-embeddings-and-vector-search-for-beginners/",
+          "publishedOn": "2026-11-18T07:47:47.000Z",
+          "wordCount": null,
+          "title": "Understanding AI Embeddings and Vector Search for Beginners",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/share-live-preview-docker-cloud-sandbox-public-https-port/",
+          "author": "Collabnix Team",
+          "description": "Build an app inside a Docker Cloud Sandbox, expose a sandbox port as a public HTTPS preview with sbx --cloud port publish, then withdraw access, save your work and stop billing.",
+          "link": "https://collabnix.com/share-live-preview-docker-cloud-sandbox-public-https-port/",
+          "publishedOn": "2026-11-18T04:07:49.000Z",
+          "wordCount": null,
+          "title": "Share a Live Preview from a Docker Cloud Sandbox: Balanced Egress, Public HTTPS Ports and Clean Withdrawal",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/run-openai-codex-in-docker-sandboxes/",
+          "author": "Collabnix Team",
+          "description": "A hands-on walkthrough of the refreshed Codex agent guide for Docker Sandboxes: keep your OpenAI credential on the host, forward prompts without losing bypass mode, pin a v3 Codex workload and keep conversations across sandbox rebuilds.",
+          "link": "https://collabnix.com/run-openai-codex-in-docker-sandboxes/",
+          "publishedOn": "2026-11-17T16:27:18.000Z",
+          "wordCount": null,
+          "title": "Run OpenAI Codex in Docker Sandboxes: Host-Side OAuth, Bypass Mode Arguments, Pinned v3 Workloads and Session History",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/governing-cross-platform-ui-managing-native-icon-paradigms-across-30-internal-tools/",
+          "author": "Tanvir Kour",
+          "description": "Building a design system for one product just takes a solid visual language. Managing that same system across 30 internal enterprise tools feels like an entirely different job. You stop worrying about cohesive aesthetics. Translating concepts across competing operating system guidelines becomes your only focus. Cross-platform icon requirements shift aggressively when shipping native-looking apps on […]",
+          "link": "https://collabnix.com/governing-cross-platform-ui-managing-native-icon-paradigms-across-30-internal-tools/",
+          "publishedOn": "2026-11-17T10:01:13.000Z",
+          "wordCount": null,
+          "title": "Governing Cross-Platform UI: Managing Native Icon Paradigms Across 30 Internal Tools",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76575",
+          "author": "Tanvir Kour",
+          "description": "Artificial intelligence agents have rapidly become integral to modern business workflows. From automating routine tasks and optimizing supply chains to making...",
+          "link": "https://collabnix.com/the-human-backstop-for-ai-agents-scoped-tokens-kill-switches-and-who-gets-paged/",
+          "publishedOn": "2026-11-17T09:17:20.000Z",
+          "wordCount": null,
+          "title": "The Human Backstop for AI Agents: Scoped Tokens, Kill Switches and Who Gets Paged",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76572",
+          "author": "Tanvir Kour",
+          "description": "Failover design gets framed as a choice between two architectures, but for a team without a dedicated site reliability engineer the real question is how much...",
+          "link": "https://collabnix.com/active-active-vs-active-passive-multi-region-failover-design-for-teams-without-a-dedicated-sre/",
+          "publishedOn": "2026-11-17T09:16:41.000Z",
+          "wordCount": null,
+          "title": "Active-Active vs Active-Passive: Multi-Region Failover Design for Teams Without a Dedicated SRE",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76562",
+          "author": "Tanvir Kour",
+          "description": "The rapid adoption of artificial intelligence (AI) across industries has intensified the demand for powerful computing resources, particularly GPUs (Graphics...",
+          "link": "https://collabnix.com/own-or-rent-your-gpus-total-cost-of-on-prem-ai-hardware-staff-included/",
+          "publishedOn": "2026-11-17T09:16:20.000Z",
+          "wordCount": null,
+          "title": "Own or Rent Your GPUs: Total Cost of On-Prem AI Hardware, Staff Included",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76569",
+          "author": "Tanvir Kour",
+          "description": "GitOps has transformed how organizations manage infrastructure and application deployments by enabling declarative configurations, version control, and...",
+          "link": "https://collabnix.com/drift-detection-when-a-second-team-touches-prod-reconciling-out-of-hours-manual-fixes-in-gitops/",
+          "publishedOn": "2026-11-17T09:14:58.000Z",
+          "wordCount": null,
+          "title": "Drift Detection When a Second Team Touches Prod: Reconciling Out-of-Hours Manual Fixes in GitOps",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76566",
+          "author": "Tanvir Kour",
+          "description": "Kubernetes has become synonymous with container orchestration and application deployment in the cloud-native era.",
+          "link": "https://collabnix.com/myth-vs-reality-kubernetes-alone-does-not-make-your-workloads-portable/",
+          "publishedOn": "2026-11-17T09:14:41.000Z",
+          "wordCount": null,
+          "title": "Myth vs Reality: Kubernetes Alone Does Not Make Your Workloads Portable",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76563",
+          "author": "Tanvir Kour",
+          "description": "For many organizations, the cloud promised agility, scalability, and cost-efficiency. The allure of on-demand resources, rapid deployment, and elastic scaling...",
+          "link": "https://collabnix.com/when-the-cloud-bill-says-go-back-on-prem-running-hybrid-without-two-ops-teams/",
+          "publishedOn": "2026-11-17T09:14:20.000Z",
+          "wordCount": null,
+          "title": "When the Cloud Bill Says Go Back On-Prem: Running Hybrid Without Two Ops Teams",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76559",
+          "author": "Tanvir Kour",
+          "description": "In today’s fast-paced tech landscape, reducing the time it takes for a new developer to become fully productive is crucial.",
+          "link": "https://collabnix.com/day-one-developer-onboarding-provisioning-access-devices-and-cluster-credentials-automatically/",
+          "publishedOn": "2026-11-17T09:13:57.000Z",
+          "wordCount": null,
+          "title": "Day-One Developer Onboarding: Provisioning Access, Devices and Cluster Credentials Automatically",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76558",
+          "author": "Tanvir Kour",
+          "description": "Spinning up your first cloud subscription takes about ten minutes. You swipe a card, name a resource group, deploy a container, and it works.",
+          "link": "https://collabnix.com/landing-zones-explained-why-your-first-cloud-subscription-should-not-be-your-last/",
+          "publishedOn": "2026-11-17T09:13:54.000Z",
+          "wordCount": null,
+          "title": "Landing Zones Explained: Why Your First Cloud Subscription Should Not Be Your Last",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76555",
+          "author": "Tanvir Kour",
+          "description": "In today’s rapidly evolving digital landscape, organizations heavily reliant on Kubernetes clusters face the daunting task of managing upgrades - not just of...",
+          "link": "https://collabnix.com/a-quarterly-upgrade-calendar-for-clusters-node-images-and-the-dependencies-nobody-owns/",
+          "publishedOn": "2026-11-17T09:13:39.000Z",
+          "wordCount": null,
+          "title": "A Quarterly Upgrade Calendar for Clusters, Node Images and the Dependencies Nobody Owns",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76552",
+          "author": "Tanvir Kour",
+          "description": "In the evolving landscape of cloud-native applications, Kubernetes has become the cornerstone for orchestrating containerized workloads.",
+          "link": "https://collabnix.com/network-policies-are-off-by-default-segmenting-namespaces-before-an-auditor-asks/",
+          "publishedOn": "2026-11-17T09:13:10.000Z",
+          "wordCount": null,
+          "title": "Network Policies Are Off by Default: Segmenting Namespaces Before an Auditor Asks",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76549",
+          "author": "Tanvir Kour",
+          "description": "Most teams can tell you whether last night's backup job finished. Far fewer can tell you whether they could rebuild a cluster from it.",
+          "link": "https://collabnix.com/testing-restores-not-backups-a-cluster-state-and-persistent-volume-recovery-drill/",
+          "publishedOn": "2026-11-17T09:12:48.000Z",
+          "wordCount": null,
+          "title": "Testing Restores, Not Backups: A Cluster State and Persistent Volume Recovery Drill",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76542",
+          "author": "Tanvir Kour",
+          "description": "A runbook is the written procedure for one operational task: restart a stuck service, rotate a leaked key, fail the database over to a replica.",
+          "link": "https://collabnix.com/runbooks-as-code-operational-docs-any-engineer-or-outside-team-can-execute/",
+          "publishedOn": "2026-11-17T09:12:40.000Z",
+          "wordCount": null,
+          "title": "Runbooks as Code: Operational Docs Any Engineer or Outside Team Can Execute",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76544",
+          "author": "Tanvir Kour",
+          "description": "In today’s increasingly data-driven economy, businesses across many sectors face mounting pressure to manage their data securely and in compliance with strict...",
+          "link": "https://collabnix.com/self-hosted-models-vs-api-calls-data-governance-trade-offs-for-regulated-customers/",
+          "publishedOn": "2026-11-17T09:12:26.000Z",
+          "wordCount": null,
+          "title": "Self-Hosted Models vs API Calls: Data Governance Trade-Offs for Regulated Customers",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76539",
+          "author": "Tanvir Kour",
+          "description": "Kubernetes earned its reputation on stateless services you could kill and reschedule without a second thought. That assumption aged badly.",
+          "link": "https://collabnix.com/ransomware-meets-the-cluster-where-stateful-workloads-and-object-storage-are-exposed/",
+          "publishedOn": "2026-11-17T09:11:45.000Z",
+          "wordCount": null,
+          "title": "Ransomware Meets the Cluster: Where Stateful Workloads and Object Storage Are Exposed",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76536",
+          "author": "Tanvir Kour",
+          "description": "In today’s fast-paced software development environment, Continuous Integration (CI) pipelines are the backbone of rapid and reliable code delivery.",
+          "link": "https://collabnix.com/secrets-sprawl-in-ci-rotating-tokens-across-clusters-vaults-and-vendors-before-they-leak/",
+          "publishedOn": "2026-11-17T09:11:28.000Z",
+          "wordCount": null,
+          "title": "Secrets Sprawl in CI: Rotating Tokens Across Clusters, Vaults and Vendors Before They Leak",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76532",
+          "author": "Tanvir Kour",
+          "description": "In today’s fast-paced software development landscape, containerization and continuous integration/continuous deployment (CI/CD) pipelines have become the norm.",
+          "link": "https://collabnix.com/image-scanning-and-sboms-without-a-security-engineer-who-signs-off-on-the-pipeline/",
+          "publishedOn": "2026-11-17T09:11:04.000Z",
+          "wordCount": null,
+          "title": "Image Scanning and SBOMs Without a Security Engineer: Who Signs Off on the Pipeline",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=76529",
+          "author": "Tanvir Kour",
+          "description": "In many small to mid-sized businesses, particularly those in IT and tech-driven industries, a two-person on-call rotation is a common staffing strategy to...",
+          "link": "https://collabnix.com/the-real-cost-of-a-two-person-on-call-rotation-and-what-outsourcing-it-looks-like/",
+          "publishedOn": "2026-11-17T09:10:24.000Z",
+          "wordCount": null,
+          "title": "The Real Cost of a Two-Person On-Call Rotation and What Outsourcing It Looks Like",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/your-cluster-is-hardened-but-your-laptops-are-not-the-endpoint-gap-in-devops/",
+          "author": "Tanvir Kour",
+          "description": "In the world of DevOps, securing container clusters, cloud infrastructure, and APIs has become a fundamental priority.",
+          "link": "https://collabnix.com/your-cluster-is-hardened-but-your-laptops-are-not-the-endpoint-gap-in-devops/",
+          "publishedOn": "2026-11-17T09:08:48.000Z",
+          "wordCount": null,
+          "title": "Your Cluster Is Hardened but Your Laptops Are Not: The Endpoint Gap in DevOps",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-sandboxes-develop-test-locally-publish-ports-host-services/",
+          "author": "Collabnix Team",
+          "description": "A hands-on walkthrough of the Docker Sandboxes local development workflow: publish a sandboxed dev server with sbx ports, get IPv4 and IPv6 binding right, and let agents reach host services through host.docker.internal.",
+          "link": "https://collabnix.com/docker-sandboxes-develop-test-locally-publish-ports-host-services/",
+          "publishedOn": "2026-11-16T16:25:47.000Z",
+          "wordCount": null,
+          "title": "Develop and Test Locally in Docker Sandboxes: Publishing Dev Server Ports, IPv6 Binding and Reaching Host Services",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/run-factory-droid-docker-sandboxes-factory-api-key-exec-tasks/",
+          "author": "Collabnix Team",
+          "description": "A hands-on walkthrough of running Factory's Droid agent with the sbx CLI: storing a Factory API key on the host, passing exec tasks to the agent, keeping config in the repo, and what changes in Docker Cloud Sandboxes.",
+          "link": "https://collabnix.com/run-factory-droid-docker-sandboxes-factory-api-key-exec-tasks/",
+          "publishedOn": "2026-11-16T08:23:25.000Z",
+          "wordCount": null,
+          "title": "Run Factory Droid in Docker Sandboxes: Host-Held Factory API Keys, exec Tasks and Cloud Limits",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/run-cursor-cli-docker-sandboxes/",
+          "author": "Collabnix Team",
+          "description": "A hands-on walkthrough of running the Cursor CLI agent in Docker Sandboxes with the sbx CLI: storing the Cursor key on the host, OAuth through the proxy, how forwarded arguments merge with the YOLO-mode default, AGENTS.md config, mountless sandboxes and the cloud equivalent.",
+          "link": "https://collabnix.com/run-cursor-cli-docker-sandboxes/",
+          "publishedOn": "2026-11-16T05:05:40.000Z",
+          "wordCount": null,
+          "title": "Run Cursor CLI in Docker Sandboxes: Host-Held API Keys, OAuth Through the Proxy and YOLO Mode by Default",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/run-kiro-docker-sandboxes-device-flow-login/",
+          "author": "Collabnix Team",
+          "description": "A hands-on guide to running the Kiro CLI agent in Docker Sandboxes with sbx: device flow authentication, how the chat --trust-all-tools ENTRYPOINT shapes argument forwarding, and why the login lives inside the sandbox.",
+          "link": "https://collabnix.com/run-kiro-docker-sandboxes-device-flow-login/",
+          "publishedOn": "2026-11-15T16:28:52.000Z",
+          "wordCount": null,
+          "title": "Run Kiro in Docker Sandboxes: Device Flow Login, ENTRYPOINT Argument Forwarding and Where Credentials Live",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/run-github-copilot-cli-docker-sandboxes/",
+          "author": "Collabnix Team",
+          "description": "A technical walkthrough of the Docker Sandboxes Copilot guide: store your GitHub token as a host-side secret, launch Copilot with sbx run, control argument forwarding, and lock down the workspace with clone mode and read-only mounts.",
+          "link": "https://collabnix.com/run-github-copilot-cli-docker-sandboxes/",
+          "publishedOn": "2026-11-15T08:25:36.000Z",
+          "wordCount": null,
+          "title": "Run GitHub Copilot CLI in Docker Sandboxes: Proxy-Injected Tokens, YOLO Mode Defaults and Safer Workspaces",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-sandboxes-api-sdk-first-cloud-sandbox-typescript/",
+          "author": "Collabnix Team",
+          "description": "Docker Sandboxes now has an API and TypeScript SDK. Learn how to launch a Cloud Sandbox from code, run a command, delete it, and handle PAT auth, compute sizes, quotas and safe retries.",
+          "link": "https://collabnix.com/docker-sandboxes-api-sdk-first-cloud-sandbox-typescript/",
+          "publishedOn": "2026-11-14T03:27:12.000Z",
+          "wordCount": null,
+          "title": "Run Your First Docker Cloud Sandbox from TypeScript: The New Sandboxes API and SDK",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-cloud-sandboxes-scheduled-agent-tasks-sbx-schedule/",
+          "author": "Collabnix Team",
+          "description": "Docker Cloud Sandboxes can now run unattended agent tasks on a cron cadence. This guide walks through sbx --cloud schedule create, test runs, safe updates, credential renewal and cleanup.",
+          "link": "https://collabnix.com/docker-cloud-sandboxes-scheduled-agent-tasks-sbx-schedule/",
+          "publishedOn": "2026-11-12T16:24:54.000Z",
+          "wordCount": null,
+          "title": "Run Scheduled Agent Tasks on Docker Cloud Sandboxes with sbx schedule: From Cron to Cleanup",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/connect-claude-desktop-docker-sandboxes-ssh/",
+          "author": "Collabnix Team",
+          "description": "Point Claude Desktop at a Docker Sandbox over SSH so Claude Code runs in an isolated microVM. This guide covers credential setup, sbx setup ssh, the claude.sbx auto-create profile, cloud SSH and the documented troubleshooting steps.",
+          "link": "https://collabnix.com/connect-claude-desktop-docker-sandboxes-ssh/",
+          "publishedOn": "2026-11-12T09:11:09.000Z",
+          "wordCount": null,
+          "title": "Connect Claude Desktop to Docker Sandboxes over SSH: Credentials, the claude.sbx Auto-Create Profile and Windows Fixes",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-sandboxes-authenticate-cli-tools-dynamic-secrets/",
+          "author": "Collabnix Team",
+          "description": "Give sandboxed agents access to gh, private registries and GitHub Packages without putting a single credential inside the sandbox. A hands-on walkthrough of sbx dynamic secret sources with --command, --ref and --refresh.",
+          "link": "https://collabnix.com/docker-sandboxes-authenticate-cli-tools-dynamic-secrets/",
+          "publishedOn": "2026-11-11T08:27:25.000Z",
+          "wordCount": null,
+          "title": "Authenticate CLI Tools in Docker Sandboxes: Dynamic Secrets from gh, 1Password and AWS Secrets Manager",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/migrate-ai-app-from-heroku/",
+          "author": "Tanvir Kour",
+          "description": "A practical tutorial for moving an AI app off Heroku: handle secrets safely, containerize the web and worker processes, migrate Postgres with rollback.",
+          "link": "https://collabnix.com/migrate-ai-app-from-heroku/",
+          "publishedOn": "2026-11-11T06:36:03.000Z",
+          "wordCount": null,
+          "title": "Migrating an AI App from Heroku: Secrets, Containers and Background Workers",
+          "imageUrl": null
+        },
         {
           "id": "https://collabnix.com/building-action-conditioned-world-foundation-models-how-nvidia-cosmos-powers-interactive-simulation-physical-ai/",
           "author": "Manish Lingadevaru",
@@ -2668,376 +3204,6 @@
           "wordCount": null,
           "title": "Mastering DevOps Automation with Claude Code: A Beginner’s Guide",
           "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/?p=75660",
-          "author": "Tanvir Kour",
-          "description": "A demanding sprint can put even a close-knit tech team under pressure. Tight deadlines, stubborn bugs, shifting requirements, and a growing backlog can quickly drain energy, especially when several difficult sprints arrive back-to-back. Boosting morale during these periods requires more than ordering lunch or telling everyone to push through. Managers can protect their teams by […]",
-          "link": "https://collabnix.com/6-ways-to-boost-tech-team-morale-during-high-stress-sprints/",
-          "publishedOn": "2026-09-10T16:15:17.000Z",
-          "wordCount": null,
-          "title": "6 Ways to Boost Tech Team Morale During High-Stress Sprints",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/how-to-get-structured-json-output-from-llms-openai-claude-gemini/",
-          "author": "Collabnix Team",
-          "description": "Learn how to transform LLM outputs into structured JSON using OpenAI, Claude, and other models for seamless integration in applications.",
-          "link": "https://collabnix.com/how-to-get-structured-json-output-from-llms-openai-claude-gemini/",
-          "publishedOn": "2026-09-10T04:59:42.000Z",
-          "wordCount": null,
-          "title": "How to Get Structured JSON Output from LLMs (OpenAI, Claude, Gemini)",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/claude-code-empowering-your-terminal-with-ai-in-2025/",
-          "author": "Collabnix Team",
-          "description": "Discover Claude Code, the revolutionary AI-powered terminal coding assistant by Anthropic, and learn how to install and maximize its potential in your workflow.",
-          "link": "https://collabnix.com/claude-code-empowering-your-terminal-with-ai-in-2025/",
-          "publishedOn": "2026-09-09T04:57:11.000Z",
-          "wordCount": null,
-          "title": "Claude Code: Empowering Your Terminal with AI in 2025",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/integrating-openclaw-agents-with-external-apis-and-tools/",
-          "author": "Collabnix Team",
-          "description": "Explore how to connect OpenClaw agents to external APIs and tools, enhancing their functionality within AI-driven ecosystems.",
-          "link": "https://collabnix.com/integrating-openclaw-agents-with-external-apis-and-tools/",
-          "publishedOn": "2026-09-08T04:56:31.000Z",
-          "wordCount": null,
-          "title": "Integrating OpenClaw Agents with External APIs and Tools",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/understanding-the-true-costs-of-running-ai-in-production/",
-          "author": "Collabnix Team",
-          "description": "Discover the real-world breakdown of costs for running AI in production — from infrastructure to software licensing and more.",
-          "link": "https://collabnix.com/understanding-the-true-costs-of-running-ai-in-production/",
-          "publishedOn": "2026-09-07T05:00:12.000Z",
-          "wordCount": null,
-          "title": "Understanding the True Costs of Running AI in Production",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/ai-agents-vs-chatbots-understanding-key-differences-and-their-impact/",
-          "author": "Collabnix Team",
-          "description": "Explore the fundamental differences between AI agents and chatbots. Understand their capabilities, deployment strategies, and the impact on modern tech infrastructures.",
-          "link": "https://collabnix.com/ai-agents-vs-chatbots-understanding-key-differences-and-their-impact/",
-          "publishedOn": "2026-09-06T04:54:40.000Z",
-          "wordCount": null,
-          "title": "AI Agents vs Chatbots: Understanding Key Differences and Their Impact",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/how-to-build-a-custom-ai-agent-with-openclaw-in-30-minutes/",
-          "author": "Collabnix Team",
-          "description": "Learn how to build a custom AI agent using OpenClaw in just 30 minutes with step-by-step guidance and insights.",
-          "link": "https://collabnix.com/how-to-build-a-custom-ai-agent-with-openclaw-in-30-minutes/",
-          "publishedOn": "2026-09-05T04:44:33.000Z",
-          "wordCount": null,
-          "title": "How to Build a Custom AI Agent with OpenClaw in 30 Minutes",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/?p=75626",
-          "author": "Collabnix Team",
-          "description": "PHP still runs a substantial share of the web, and most of it is code somebody else wrote years ago.  Finding a developer willing to own that rather than rebuild it is harder than finding one who can write new features. The providers below solve that problem in genuinely different ways. The gap between them […]",
-          "link": "https://collabnix.com/5-best-virtual-assistant-service-providers-to-hire-php-developers/",
-          "publishedOn": "2026-09-03T13:09:49.000Z",
-          "wordCount": null,
-          "title": "5 Best Virtual Assistant Service Providers To Hire PHP Developers",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/?p=75613",
-          "author": "Collabnix Team",
-          "description": "Ollama ships a built in web search and page fetch API you can hand to a model as tools. Here is how to build a local research agent with qwen3:4b that decides what to search, reads the pages, and cites its sources.",
-          "link": "https://collabnix.com/ollama-web-search-api-research-agent/",
-          "publishedOn": "2026-09-03T09:06:32.000Z",
-          "wordCount": null,
-          "title": "Ollama Web Search API: Build a Local AI Research Agent That Browses",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/?p=75612",
-          "author": "Collabnix Team",
-          "description": "Ollama Cloud lets you run frontier sized models by adding a :cloud suffix to the model name. Same commands, same localhost port, no GPU required. Full tutorial with Python, JavaScript, curl and a local plus cloud routing pattern.",
-          "link": "https://collabnix.com/ollama-cloud-models-tutorial/",
-          "publishedOn": "2026-09-03T09:00:34.000Z",
-          "wordCount": null,
-          "title": "Ollama Cloud Models: Run 120B Parameter LLMs Without a GPU",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/openclaw-vs-autogen-comparing-open-source-ai-agent-frameworks-2/",
-          "author": "Collabnix Team",
-          "description": "Comparing OpenClaw and AutoGen, two open-source AI frameworks, reveals their potential in developing scalable AI agents. Learn about their setups, features, and application environments.",
-          "link": "https://collabnix.com/openclaw-vs-autogen-comparing-open-source-ai-agent-frameworks-2/",
-          "publishedOn": "2026-09-03T04:49:27.000Z",
-          "wordCount": null,
-          "title": "OpenClaw vs AutoGen: Comparing Open Source AI Agent Frameworks",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/building-an-ai-agent-for-web-search-and-summarization/",
-          "author": "Collabnix Team",
-          "description": "Learn how to build an AI agent capable of intelligent web search and summarization using Python and Docker, with a focus on Retrieval-Augmented Generation, web scraping, and API integration.",
-          "link": "https://collabnix.com/building-an-ai-agent-for-web-search-and-summarization/",
-          "publishedOn": "2026-09-02T04:51:13.000Z",
-          "wordCount": null,
-          "title": "Building an AI Agent for Web Search and Summarization",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/?p=75594",
-          "author": "Tanvir Kour",
-          "description": "An AI-generated storyboard is useful input to a Remotion Docker pipeline, but it is not a trusted build artifact. It may contain an unsupported claim, an invalid asset path, or scene code that should never run on a workstation with developer credentials. A safer video pipeline looks more like software delivery. The storyboard becomes a […]",
-          "link": "https://collabnix.com/how-to-build-an-auditable-remotion-docker-video-pipeline/",
-          "publishedOn": "2026-09-01T08:01:57.000Z",
-          "wordCount": null,
-          "title": "How to Build an Auditable Remotion Docker Video Pipeline",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/mastering-structured-json-output-from-llms-techniques-for-openai-claude-and-gemini/",
-          "author": "Collabnix Team",
-          "description": "Learn how to extract structured JSON outputs from LLMs like OpenAI, Claude, and Gemini for enhanced data interoperability in AI applications.",
-          "link": "https://collabnix.com/mastering-structured-json-output-from-llms-techniques-for-openai-claude-and-gemini/",
-          "publishedOn": "2026-09-01T05:24:22.000Z",
-          "wordCount": null,
-          "title": "Mastering Structured JSON Output from LLMs: Techniques for OpenAI, Claude, and Gemini",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/kueue-on-kubernetes-gpu-job-queueing-and-fair-share-quotas-for-ai-workloads/",
-          "author": "Ajeet Raina",
-          "description": "The default Kubernetes scheduler has no idea your GPUs are shared between teams. This hands-on lab uses Kueue to add job level admission, per team quotas, cohort borrowing and reclaim preemption, and runs on a laptop with no GPUs required.",
-          "link": "https://collabnix.com/kueue-on-kubernetes-gpu-job-queueing-and-fair-share-quotas-for-ai-workloads/",
-          "publishedOn": "2026-09-01T05:07:54.000Z",
-          "wordCount": null,
-          "title": "Kueue on Kubernetes: GPU Job Queueing and Fair-Share Quotas for AI Workloads",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/kyverno-1-19-deprecates-clusterpolicy-a-hands-on-guide-to-cel-policies/",
-          "author": "Ajeet Raina",
-          "description": "Kyverno 1.19 deprecated ClusterPolicy and Policy, with removal coming in v1.20. This hands-on lab covers the new CEL based ValidatingPolicy and MutatingPolicy types, a full old-to-new mapping table, and how to test policies in CI before you migrate.",
-          "link": "https://collabnix.com/kyverno-1-19-deprecates-clusterpolicy-a-hands-on-guide-to-cel-policies/",
-          "publishedOn": "2026-09-01T05:06:12.000Z",
-          "wordCount": null,
-          "title": "Kyverno 1.19 Deprecates ClusterPolicy: A Hands-On Guide to CEL Policies",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/ingress-nginx-is-retired-a-hands-on-migration-to-gateway-api-with-ingress2gateway-1-0/",
-          "author": "Ajeet Raina",
-          "description": "Ingress-NGINX maintenance ended in March 2026. This hands-on lab walks through converting your Ingress resources with ingress2gateway 1.0 and serving the same traffic through Envoy Gateway and the Kubernetes Gateway API.",
-          "link": "https://collabnix.com/ingress-nginx-is-retired-a-hands-on-migration-to-gateway-api-with-ingress2gateway-1-0/",
-          "publishedOn": "2026-09-01T05:04:15.000Z",
-          "wordCount": null,
-          "title": "Ingress-NGINX Is Retired: A Hands-On Migration to Gateway API with ingress2gateway 1.0",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/deploying-openclaw-agents-to-production-best-practices-2/",
-          "author": "Collabnix Team",
-          "description": "Discover the best practices for deploying OpenClaw AI agents to production, covering foundational setups, Dockerization, and Kubernetes scaling strategies.",
-          "link": "https://collabnix.com/deploying-openclaw-agents-to-production-best-practices-2/",
-          "publishedOn": "2026-08-26T02:08:22.000Z",
-          "wordCount": null,
-          "title": "Deploying OpenClaw Agents to Production: Best Practices",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/mastering-prompt-engineering-essentials-for-chatgpt-claude-and-gemini/",
-          "author": "Collabnix Team",
-          "description": "Discover the essential practices of prompt engineering for optimizing interactions with models like ChatGPT, Claude, and Gemini.",
-          "link": "https://collabnix.com/mastering-prompt-engineering-essentials-for-chatgpt-claude-and-gemini/",
-          "publishedOn": "2026-08-25T01:59:29.000Z",
-          "wordCount": null,
-          "title": "Mastering Prompt Engineering: Essentials for ChatGPT, Claude, and Gemini",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/claude-code-tips-and-tricks-10-best-practices-every-developer-should-know/",
-          "author": "Collabnix Team",
-          "description": "Discover how Claude Code transforms software development through AI-driven multi-file editing, command execution, and streamlined git operations in this in-depth guide.",
-          "link": "https://collabnix.com/claude-code-tips-and-tricks-10-best-practices-every-developer-should-know/",
-          "publishedOn": "2026-08-24T02:05:48.000Z",
-          "wordCount": null,
-          "title": "Claude Code Tips and Tricks: 10 Best Practices Every Developer Should Know",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/?p=75479",
-          "author": "Ajeet Raina",
-          "description": "Prerequisites Python 3.10+ Installs: pip install langchain langchain-openai, pip install langgraph, pip install crewai An API key for your chosen model provider(s) Same task for all three frameworks: an agent that answers a question using one search tool. LangChain from langchain.agents import create_agent from langchain.tools import tool @tool def search(query: str) -> str: \"\"\"Search the […]",
-          "link": "https://collabnix.com/langchain-vs-langgraph-vs-crewai-same-task-three-frameworks-code-comparison/",
-          "publishedOn": "2026-08-23T23:07:44.000Z",
-          "wordCount": null,
-          "title": "LangChain vs LangGraph vs CrewAI: Same Task, Three Frameworks (Code Comparison)",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/?p=75477",
-          "author": "Ajeet Raina",
-          "description": "Prerequisites Python 3.10+ An API key from a model provider (OpenAI, Anthropic, Google, etc.) Install packages: pip install -U langchain langchain-openai Step 1: Install & set your API key uv add langchain langchain-openai export OPENAI_API_KEY=\"your-api-key\" Step 2: Define a tool from langchain.tools import tool @tool def check_order_status(order_id: str) -> str: \"\"\"Look up the shipping status […]",
-          "link": "https://collabnix.com/langchain-quickstart-build-your-first-ai-agent-tutorial/",
-          "publishedOn": "2026-08-23T23:07:10.000Z",
-          "wordCount": null,
-          "title": "LangChain Quickstart: Build Your First AI Agent (Tutorial)",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/?p=75481",
-          "author": "Ajeet Raina",
-          "description": "Prerequisites Python 3.10+ Install: pip install -U langchain langchain-openai langchain-community chromadb An OpenAI (or other provider) API key Step 1: Load & split your documents from langchain_community.document_loaders import DirectoryLoader from langchain.text_splitter import RecursiveCharacterTextSplitter docs = DirectoryLoader(\"./knowledge_base\", glob=\"**/*.md\").load() chunks = RecursiveCharacterTextSplitter( chunk_size=800, chunk_overlap=100 ).split_documents(docs) Step 2: Embed & store in a vector database from langchain_openai import […]",
-          "link": "https://collabnix.com/build-a-rag-pipeline-with-langchain-a-code-first-tutorial/",
-          "publishedOn": "2026-08-23T23:05:33.000Z",
-          "wordCount": null,
-          "title": "Build a RAG Pipeline with LangChain: A Code-First Tutorial",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/?p=75554",
-          "author": "Ajeet Raina",
-          "description": "Per-token prices collapsed, but agent loops made bills explode. The engineering fix: where tokens actually go, and five levers that take 80-90% off the bill with verified 2026 pricing, code, and a worked example.",
-          "link": "https://collabnix.com/cut-your-llm-token-bill-by-85-in-2026-caching-routing-and-context-discipline/",
-          "publishedOn": "2026-08-23T23:01:45.000Z",
-          "wordCount": null,
-          "title": "Cut Your LLM Token Bill by 85% in 2026: Caching, Routing, and Context Discipline",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/top-10-real-world-use-cases-for-openclaw-ai-agents-in-2025-3/",
-          "author": "Collabnix Team",
-          "description": "Explore how OpenClaw AI agents are set to transform industries in 2025, with real-world applications ranging from customer support to predictive maintenance.",
-          "link": "https://collabnix.com/top-10-real-world-use-cases-for-openclaw-ai-agents-in-2025-3/",
-          "publishedOn": "2026-08-23T02:09:12.000Z",
-          "wordCount": null,
-          "title": "Top 10 Real-World Use Cases for OpenClaw AI Agents in 2025",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/top-10-real-world-use-cases-for-openclaw-ai-agents-in-2025-2/",
-          "author": "Collabnix Team",
-          "description": "Explore how OpenClaw AI agents are set to transform industries in 2025, with real-world applications ranging from customer support to predictive maintenance.",
-          "link": "https://collabnix.com/top-10-real-world-use-cases-for-openclaw-ai-agents-in-2025-2/",
-          "publishedOn": "2026-08-23T02:08:52.000Z",
-          "wordCount": null,
-          "title": "Top 10 Real-World Use Cases for OpenClaw AI Agents in 2025",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/openclaw-and-docker-containerizing-your-ai-agent-workflows-2/",
-          "author": "Collabnix Team",
-          "description": "Explore containerizing AI agent workflows with Docker, leveraging OpenClaw for scalable and efficient AI systems deployment.",
-          "link": "https://collabnix.com/openclaw-and-docker-containerizing-your-ai-agent-workflows-2/",
-          "publishedOn": "2026-08-22T01:57:58.000Z",
-          "wordCount": null,
-          "title": "OpenClaw and Docker: Containerizing Your AI Agent Workflows",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/openclaw-and-docker-containerizing-your-ai-agent-workflows/",
-          "author": "Collabnix Team",
-          "description": "Explore containerizing AI agent workflows with Docker, leveraging OpenClaw for scalable and efficient AI systems deployment.",
-          "link": "https://collabnix.com/openclaw-and-docker-containerizing-your-ai-agent-workflows/",
-          "publishedOn": "2026-08-22T01:57:35.000Z",
-          "wordCount": null,
-          "title": "OpenClaw and Docker: Containerizing Your AI Agent Workflows",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/beginners-guide-to-using-claude-code-for-devops-automation/",
-          "author": "Collabnix Team",
-          "description": "Leverage Claude Code's AI-driven capabilities to streamline and automate your DevOps processes directly from the terminal.",
-          "link": "https://collabnix.com/beginners-guide-to-using-claude-code-for-devops-automation/",
-          "publishedOn": "2026-08-21T02:05:17.000Z",
-          "wordCount": null,
-          "title": "Beginner’s Guide to Using Claude Code for DevOps Automation",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/ai-in-enterprise-2025-adoption-stats-use-cases-and-roi-data-2/",
-          "author": "Collabnix Team",
-          "description": "Explore AI's transformative role in enterprises by 2025, examining adoption stats, use cases, and ROI data essential for strategic business decisions.",
-          "link": "https://collabnix.com/ai-in-enterprise-2026-adoption-stats-use-cases-and-roi-data-2/",
-          "publishedOn": "2026-08-20T01:58:10.000Z",
-          "wordCount": null,
-          "title": "AI in Enterprise 2026: Adoption Stats, Use Cases, and ROI Data",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/ai-in-enterprise-2025-adoption-stats-use-cases-and-roi-data-2/",
-          "author": "Collabnix Team",
-          "description": "Explore AI's transformative role in enterprises by 2025, examining adoption stats, use cases, and ROI data essential for strategic business decisions.",
-          "link": "https://collabnix.com/ai-in-enterprise-2025-adoption-stats-use-cases-and-roi-data-2/",
-          "publishedOn": "2026-08-20T01:58:10.000Z",
-          "wordCount": null,
-          "title": "AI in Enterprise 2025: Adoption Stats, Use Cases, and ROI Data",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/openclaw-vs-langchain-vs-crewai-which-ai-agent-framework-should-you-use/",
-          "author": "Collabnix Team",
-          "description": "Choosing the right AI agent framework is a critical decision for developers. Explore the strengths and challenges of OpenClaw, LangChain, and CrewAI for AI agent development.",
-          "link": "https://collabnix.com/openclaw-vs-langchain-vs-crewai-which-ai-agent-framework-should-you-use/",
-          "publishedOn": "2026-08-19T01:59:12.000Z",
-          "wordCount": null,
-          "title": "OpenClaw vs LangChain vs CrewAI: Which AI Agent Framework Should You Use?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/integrating-openclaw-with-local-language-models-a-deep-dive-into-ollama-and-lm-studio-2/",
-          "author": "Collabnix Team",
-          "description": "Explore the integration of OpenClaw with local LLMs using Ollama and LM Studio, optimizing AI agent deployment with minimal cloud reliance.",
-          "link": "https://collabnix.com/integrating-openclaw-with-local-language-models-a-deep-dive-into-ollama-and-lm-studio/",
-          "publishedOn": "2026-08-18T01:57:39.000Z",
-          "wordCount": null,
-          "title": "Integrating OpenClaw with Local Language Models: A Deep Dive into Ollama and LM Studio",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/openclaw-vs-semantic-kernel-choosing-the-right-ai-framework-for-your-needs-2/",
-          "author": "Collabnix Team",
-          "description": "Explore OpenClaw and Semantic Kernel to find the AI framework that aligns with your development needs. Compare capabilities, community support, and practical use cases.",
-          "link": "https://collabnix.com/openclaw-vs-semantic-kernel-choosing-the-right-ai-framework-for-your-needs-2/",
-          "publishedOn": "2026-08-17T02:00:53.000Z",
-          "wordCount": null,
-          "title": "OpenClaw vs Semantic Kernel: Choosing the Right AI Framework for Your Needs",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/building-a-multi-agent-system-architecture-and-code-tutorial/",
-          "author": "Collabnix Team",
-          "description": "Build a scalable and resilient multi-agent system with our detailed architecture guide and code examples. Discover the power of autonomous agents working in harmony.",
-          "link": "https://collabnix.com/building-a-multi-agent-system-architecture-and-code-tutorial/",
-          "publishedOn": "2026-08-15T01:56:01.000Z",
-          "wordCount": null,
-          "title": "Building a Multi-Agent System: Architecture and Code Tutorial",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/?p=75483",
-          "author": "Ajeet Raina",
-          "description": "Prerequisites Python 3.10+ Install: pip install -U langchain langgraph pydantic An API key for your model provider Basic agent with a tool from langchain.agents import create_agent from langchain.tools import tool @tool def check_order_status(order_id: str) -> str: \"\"\"Look up the shipping status for an order ID.\"\"\" return f\"Order {order_id} is out for delivery.\" agent = create_agent( […]",
-          "link": "https://collabnix.com/langchain-agents-in-practice-tools-memory-and-create_agent-code-tutorial/",
-          "publishedOn": "2026-08-14T04:57:23.000Z",
-          "wordCount": null,
-          "title": "LangChain Agents in Practice: Tools, Memory, and create_agent (Code Tutorial)",
-          "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/exploring-the-future-of-openclaw-roadmap-and-community-developments/",
-          "author": "Collabnix Team",
-          "description": "Discover what's coming next for OpenClaw, the open-source AI agent framework. Explore development roadmaps, community dynamics, and future enhancements.",
-          "link": "https://collabnix.com/exploring-the-future-of-openclaw-roadmap-and-community-developments/",
-          "publishedOn": "2026-08-14T03:05:35.000Z",
-          "wordCount": null,
-          "title": "Exploring the Future of OpenClaw: Roadmap and Community Developments",
-          "imageUrl": null
         }
       ]
     },
@@ -3115,6 +3281,56 @@
       "feedUrl": "https://www.skyue.com/feed/",
       "siteUrl": "https://www.skyue.com/",
       "articles": [
+        {
+          "id": "https://www.skyue.com/26120623.html",
+          "author": "拾月",
+          "description": "本周末杭州气温高达30度，大晴天。下周气温将骤降至10度左右，且连绵阴雨。这是近期最后一个晴朗暖和的周末。昨天天空蓝的通透，云儿层次丰富，有丝状的卷云与碎积云交织在一起，也有厚重的云朵如棉花一般...",
+          "link": "https://www.skyue.com/26120623.html",
+          "publishedOn": "2026-12-06T15:15:00.000Z",
+          "wordCount": null,
+          "title": "秋天",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.skyue.com/26120523.html",
+          "author": "拾月",
+          "description": "记录周期：11.9 - 11.30日记11.9服饰类视频（含直播）广告的优势是能看到真实的上身效果，这是淘宝服饰在面对抖音电商节节败退的原因之一。刷红果短剧时，发现很多AI类的服饰视频广告，一看...",
+          "link": "https://www.skyue.com/26120523.html",
+          "publishedOn": "2026-12-05T15:03:00.000Z",
+          "wordCount": null,
+          "title": "2026年11月拾遗",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.skyue.com/26113023.html",
+          "author": "拾月",
+          "description": "昨天我过生日。中午全家人一起到西溪湿地慢生活街区的LANLAN吃饭。店里有位服务员问我是否在阿里A区上班，我才注意到他是A区5号楼LANLAN咖啡店的咖啡师，我常在那里喝咖啡。点餐后，他送了我两...",
+          "link": "https://www.skyue.com/26113023.html",
+          "publishedOn": "2026-11-30T15:14:00.000Z",
+          "wordCount": null,
+          "title": "昨天我过生日",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.skyue.com/26112323.html",
+          "author": "拾月",
+          "description": "石头扫地机器人的乌龙故障家里的石头P20 Max集尘功能失效了，垃圾无法从尘盒收集到集尘袋。问题持续了一段时间，直到11月10日晚上找售后，售后建议返厂维修。返厂维修需要拆机、寄送、处理、再寄回...",
+          "link": "https://www.skyue.com/26112323.html",
+          "publishedOn": "2026-11-23T15:41:00.000Z",
+          "wordCount": null,
+          "title": "两次售后，几番折腾",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.skyue.com/26111523.html",
+          "author": "拾月",
+          "description": "今天去了良渚文化村。上午去永旺梦乐城参加由孩子王举办的宝宝爬爬赛，草莓爬了第四名，较第三名落后2秒，表现已经不错了。这是草莓第一次参加游戏比赛。中午在永旺的绿茶餐厅吃饭，给岳父补过生日。",
+          "link": "https://www.skyue.com/26111523.html",
+          "publishedOn": "2026-11-15T15:46:00.000Z",
+          "wordCount": null,
+          "title": "玉鸟集遛娃",
+          "imageUrl": null
+        },
         {
           "id": "https://www.skyue.com/26110822.html",
           "author": "拾月",
@@ -3194,26 +3410,6 @@
           "wordCount": null,
           "title": "iOS版Feedglot正式上架App Store",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.skyue.com/26082721.html",
-          "author": "拾月",
-          "description": "本文作者：南瓜2026年6月16日 — 6月30日 · 阿塞拜疆 / 格鲁吉亚 / 亚美尼亚从高加索回来已经两个月了，懒惰的人让豆包根据当时的朋友圈、相册和随记整理流水账游记。",
-          "link": "https://www.skyue.com/26082721.html",
-          "publishedOn": "2026-08-27T13:05:00.000Z",
-          "wordCount": null,
-          "title": "高加索三国旅行",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.skyue.com/26082214.html",
-          "author": "拾月",
-          "description": "最近做了一个RSS阅读器产品，叫Feedglot。做了两个月，目前完成度比较高，计划招募一些内测用户。",
-          "link": "https://www.skyue.com/26082214.html",
-          "publishedOn": "2026-08-22T06:36:00.000Z",
-          "wordCount": null,
-          "title": "Feedglot内测邀请",
-          "imageUrl": null
         }
       ]
     },
@@ -3222,6 +3418,111 @@
       "feedUrl": "https://bluehe.cn/rss.xml",
       "siteUrl": "https://bluehe.cn/",
       "articles": [
+        {
+          "id": "tag:bluehe.cn,2026:6172",
+          "author": "云心怀鹤",
+          "description": "2026年11月22日周日，又可以休息了，星期六天气很好，黎同学问周末可以去青秀山逛逛（说看菊展其实看三角梅更加多），又到了新一年的第十一届菊展，官方开幕首日，也就是21日，游客量强势突破十万人次。 我们分别骑着电车前往，大概50分钟路程，但是我们2点才到...",
+          "link": "https://bluehe.cn/archives/qxs-chrys-2026",
+          "publishedOn": "2026-12-05T11:50:00.000Z",
+          "wordCount": null,
+          "title": "重逛青秀山：看菊展，看三角梅",
+          "enclosure": {
+            "url": "https://bluehe.cn/usr/uploads/2026/12/IMG_20261122_142337.webp",
+            "length": "582360",
+            "type": "image/webp"
+          },
+          "imageUrl": "https://bluehe.cn/usr/uploads/2026/12/IMG_20261122_142337.webp"
+        },
+        {
+          "id": "tag:bluehe.cn,2026:6175",
+          "author": "云心怀鹤",
+          "description": "前几天上面评论区跟土木坛子聊了几句。 他说他把 RSS 放在主页上，一进来就能订阅；又说必须保证全文输出，别让人读到一半还得点进站里来。 我说不行。 其实两句话把我说住了，也把一件我这两个星期一直没想清楚的事翻了出来。",
+          "link": "https://bluehe.cn/archives/rss-opinion",
+          "publishedOn": "2026-12-05T11:37:00.000Z",
+          "wordCount": null,
+          "title": "全文/摘要输出：想听听订阅者的意见",
+          "enclosure": {
+            "url": "https://bluehe.cn/usr/uploads/2026/12/cover-rss-fulltext-20261205.webp",
+            "length": "54290",
+            "type": "image/webp"
+          },
+          "imageUrl": "https://bluehe.cn/usr/uploads/2026/12/cover-rss-fulltext-20261205.webp"
+        },
+        {
+          "id": "tag:bluehe.cn,2026:6169",
+          "author": "云心怀鹤",
+          "description": "统计后台忽然冒出一堆棋牌、体育类域名，看着像外链，其实是机器在批量请求站内搜索地址，想把带关键词的页面喂给搜索引擎。这篇记录了怎么发现、怎么定性、怎么用一条 nginx 规则止住。",
+          "link": "https://bluehe.cn/archives/search-dangerous",
+          "publishedOn": "2026-11-26T15:29:00.000Z",
+          "wordCount": null,
+          "title": "两万次「假外链」：一次菠菜流量注入的排查记录",
+          "enclosure": {
+            "url": "https://bluehe.cn/usr/uploads/2026/11/search-dangerous.webp",
+            "length": "55722",
+            "type": "image/webp"
+          },
+          "imageUrl": "https://bluehe.cn/usr/uploads/2026/11/search-dangerous.webp"
+        },
+        {
+          "id": "tag:bluehe.cn,2026:6167",
+          "author": "云心怀鹤",
+          "description": "最近在各种聚合订阅里看到很多有趣的文章，一番游览下来，对感兴趣博主的写作风格、语言、主题样式都会点击看一会，最后想找个订阅的地方确实没找到。 虽然说常见的rss订阅地址都知道，比如feed、rss.xml、atom等，但没法子有时候就是想有明显的图标或者地...",
+          "link": "https://bluehe.cn/archives/rss-show",
+          "publishedOn": "2026-11-26T03:49:00.000Z",
+          "wordCount": null,
+          "title": "其实你的RSS订阅，可以放得显眼些",
+          "enclosure": {
+            "url": "https://bluehe.cn/usr/uploads/2026/11/rss-show-1.webp",
+            "length": "62396",
+            "type": "image/webp"
+          },
+          "imageUrl": "https://bluehe.cn/usr/uploads/2026/11/rss-show-1.webp"
+        },
+        {
+          "id": "tag:bluehe.cn,2026:6155",
+          "author": "云心怀鹤",
+          "description": "2026年10月31日，我前往新晋的热门地，原南宁机械厂，现在是老厂区微改造出来的工业风街区，部分区域还在装修和招商，在西乡塘区是拍人物打卡的好地方。 巨型的复古美术字，南宁红砖字墙，旁边写着南疆安寧。名称由来也有一段历史，元泰定元年，邕州路改称南宁路，取...",
+          "link": "https://bluehe.cn/archives/new-nanji",
+          "publishedOn": "2026-11-15T09:23:00.000Z",
+          "wordCount": null,
+          "title": "新南机1952：文化商业合集",
+          "enclosure": {
+            "url": "https://bluehe.cn/usr/uploads/2026/11/IMG_20261031_174809.webp",
+            "length": "417922",
+            "type": "image/webp"
+          },
+          "imageUrl": "https://bluehe.cn/usr/uploads/2026/11/IMG_20261031_174809.webp"
+        },
+        {
+          "id": "tag:bluehe.cn,2026:6152",
+          "author": "云心怀鹤",
+          "description": "距离上一篇过去太快了，我又从2026年中收到的邮箱中，挑出几封风格有意思的回邮样式，排名不分先后，去年点击下面的卡片跳转阅览。 2026推荐 1、游钓四方 一张没填完的明信片，一排数字加了虚线框，很符合明信片，配上右下角粉色福字印章是点缀。",
+          "link": "https://bluehe.cn/archives/email-reply-2026",
+          "publishedOn": "2026-11-14T13:52:00.000Z",
+          "wordCount": null,
+          "title": "回邮美学（二）：“会说话的界面”",
+          "enclosure": {
+            "url": "https://bluehe.cn/usr/uploads/2026/11/bluehe-2.webp",
+            "length": "168484",
+            "type": "image/webp"
+          },
+          "imageUrl": "https://bluehe.cn/usr/uploads/2026/11/bluehe-2.webp"
+        },
+        {
+          "id": "tag:bluehe.cn,2026:6146",
+          "author": "云心怀鹤",
+          "description": "前言 由于我写游记的时候需要一个个的查看的图片，而且长图文的时候，左边是一排图片链接，右边是一张张大图，滚着滚着就不知道写到哪一张了。这个Typecho Markdown编辑器图片一一对照给两边的图片按顺序编上号，点右边的图，左边就跳到对应那条链接、光标停...",
+          "link": "https://bluehe.cn/archives/editorimagesync-typecho",
+          "publishedOn": "2026-11-14T11:38:00.000Z",
+          "wordCount": null,
+          "title": "EditorImageSync  for Typecho",
+          "enclosure": {
+            "url": "https://bluehe.cn/usr/uploads/2026/11/EditorImageSync-%E6%8F%92%E4%BB%B6%E5%9B%BE.webp",
+            "length": "131794",
+            "type": "image/webp"
+          },
+          "imageUrl": "https://bluehe.cn/usr/uploads/2026/11/EditorImageSync-%E6%8F%92%E4%BB%B6%E5%9B%BE.webp"
+        },
         {
           "id": "tag:bluehe.cn,2026:6137",
           "author": "云心怀鹤",
@@ -3386,6 +3687,26 @@
       "siteUrl": "https://4311346.com/",
       "articles": [
         {
+          "id": "https://4311346.com/post/2026/1121-waline.html",
+          "author": null,
+          "description": "LeanCloud官方公告里有一句话我读了两遍：服务停止后，平台内留存的所有用户数据将依法永久性销毁或匿名化处理，数据一旦销毁将无法恢复。 写得挺客气，意思很硬。2027 年 01 月 12 日之后，我那些存在 LeanCloud 上的东西就没了。从 2026 年 01 月 12 日起那边已经停止新用户注册和新建应用，存量应用还能用，像一间贴了封条、但还没锁门的屋子。 离关门还有两个月。听起来不算紧，但这类事我从来不敢留到最后一周。 空着的评论新家 11 月里照着 Waline 官方的快速上手教程走了一遍：Vercel 上一键部署服务端，建一个 Neon 数据库，把项目和库绑上，环境变量配好， …\n阅读全文",
+          "link": "https://4311346.com/post/2026/1121-waline.html",
+          "publishedOn": "2026-11-21T15:32:37.000Z",
+          "wordCount": null,
+          "title": "3940条评论搬完家，我又把它们数了一遍",
+          "imageUrl": null
+        },
+        {
+          "id": "https://4311346.com/post/2026/1115-x500promax.html",
+          "author": null,
+          "description": "11月09日（周一），上午九点多，手机在桌上自己黑了一下，然后亮起，出现了VIVO的开机动画。我以为是系统更新，没在意，继续回消息。十分钟后，第二次。再十分钟，第三次。到第四次的时候，我直接把它关机了。 不是因为怕它坏，是怕它在我不知道的时候，把里面的东西弄坏。 我第一个想到的，是 CPU 虚焊 这台 X100 Ultra 是 2024年06月的机器。一英寸主摄、两亿像素长焦，用到现在拍照依然能打，是我出门只带一台设备时的底气。 但它有一个在维修圈里不算秘密的问题：用满两年左右，主板上的 CPU 焊点容易出状况，表现是随机重启、死机、突然连不上网，严重的直接开不了机。 这不是我一个人的猜测。在 …\n阅读全文",
+          "link": "https://4311346.com/post/2026/1115-x500promax.html",
+          "publishedOn": "2026-11-14T11:54:00.000Z",
+          "wordCount": null,
+          "title": "X100Ultra CPU虚焊，得算清这笔账",
+          "imageUrl": null
+        },
+        {
           "id": "https://4311346.com/post/2026/1110-layoffs.html",
           "author": null,
           "description": "上周四下午，小王给我发了一条 57 秒的语音。 她说得很急，我听了两遍才理清。2017 年 01 月 05 日入职，上海一家建筑企业，到现在 9 年 10 个月，还有2个月满 10 年。 公司 HR 找她谈协商解除，给 1 个月交接期，另外给 N。最后她问，如果我还想继续在这儿干，有什么办法。 我回了四个字：先别签字。 她不是我的员工，是朋友介绍来问的。我给不了法律意见，只能以一个做了 20 年 HR 的人的身份，帮她把这件事拆开看。 这家公司大概觉得自己把程序做足了。1 个月交接期，N，态度也不硬，一口一个协商。 但从管理侧看，这份方案里有 3 处算错，每一处都在给对方递筹码： 把第 40 …\n阅读全文",
@@ -3424,16 +3745,6 @@
           "wordCount": null,
           "title": "记忆里最严重的一次发烧…",
           "imageUrl": null
-        },
-        {
-          "id": "https://4311346.com/post/2026/0823-weight-loss.html",
-          "author": null,
-          "description": "过去几年里，有多次提到减肥，那就在这个三伏天减肥提上日程把\n三伏天，是一年中最热的时节，也是人体本身代谢最快、燃脂效率最高的黄金时段。都说“冬练三九，夏练三伏”练暂时并没有办法提上日程，但是吃… 还是需要注意。\n2026年的三伏天：\n初伏：7月15日 — 7月24日\n中伏：7月25日 — 8月13日\n末伏：8月14日 — 8月23日\n抓住一年中阳气最盛的40天，代谢翻倍，但切记莫贪凉、多饮水，不只是为了体重秤上的数字，更是为了那份由内而外的紧致与气韵。\n上一次下决心减肥是2018年夏天，一晃8年时间过去了，那时的蝉鸣仿佛还在耳边，转身却已隔了八个夏天。那一次在武汉空中健身花费2万元办理了高级会员并购买了私教课，最终因为长期出差，课没上完也没退费…后有因为疫情，费也没退。\n当是在减到10-20斤的时候，又开始缓慢增长… 武汉本身就是碳水天堂，然后北京、上海、广州、深圳、福州、西安 这几个常常去的城市更是收录着丰富的美食打卡地图。2024年更换新工作后，虽然不会再长期的俾昼作夜，晨昏颠倒，三餐不定，但仍就因为岗位性质，工作排得太满，连上厕所都要见缝插针。\n身体每天都被困在椅子上，灵魂每天都被困在日程表上。…那日行万步早已成了奢望，每天唯一的“有氧”运动，或许就是加班的尽头，骑上小牛回家的时候。\n最终~体重超过 100Kg，减肥势在必行！！！\n减肥，用对方法其实并不难\n当然，也胜在坚持，有了2018年那次2万元的教训，这次绝不再乱花钱。\n第一步，目前属于大体重，肯定是不适合突然就去运动的，先从吃开始。\n减肥的核心公式\n消耗的热量 ＞ 摄入的热量 = 体重下降\n这个差值就是“能量缺口”（Calorie Deficit）。我们身体不够用的时候，就会去分解库存的脂肪来供能。\n﻿摄入（Input），一日三餐，零食、水果、咖啡饮料\n每日吃进去的所有东西，都自带热量，把他们相加，就是每日摄入…",
-          "link": "https://4311346.com/post/2026/0823-weight-loss.html",
-          "publishedOn": "2026-08-23T15:55:01.000Z",
-          "wordCount": null,
-          "title": "减肥的第一个月，掉秤10斤",
-          "imageUrl": null
         }
       ]
     },
@@ -3443,6 +3754,26 @@
       "siteUrl": "https://www.domon.cn/",
       "articles": [
         {
+          "id": "6b16af46c3456900015e32ac",
+          "author": "Domon",
+          "description": "鼠疫剥夺了所有人爱的能力，甚至剥夺了友爱的能力。因为，爱要求一点儿未来，而我们只剩下一些当下的瞬间了。",
+          "link": "https://www.domon.cn/2026-11yue-yue-du-shu-zhai/",
+          "publishedOn": "2026-12-07T13:08:14.000Z",
+          "wordCount": null,
+          "title": "2026年11月阅读书摘",
+          "imageUrl": null
+        },
+        {
+          "id": "6af7cb3dc3456900015e329e",
+          "author": "Domon",
+          "description": "10月阅读记录\n\n《挽救计划》Done\n《火星救援》Done",
+          "link": "https://www.domon.cn/2026-10yue-yue-du-shu-zhai/",
+          "publishedOn": "2026-11-01T02:45:00.000Z",
+          "wordCount": null,
+          "title": "2026年10月阅读书摘",
+          "imageUrl": null
+        },
+        {
           "id": "6acafa581c50ab00016421fc",
           "author": "Domon",
           "description": "怀有迷惘的时候，心被景色所包围。悟道之后，景色被心所包围。",
@@ -3450,26 +3781,6 @@
           "publishedOn": "2026-10-11T02:56:43.000Z",
           "wordCount": null,
           "title": "2026年9月阅读书摘",
-          "imageUrl": null
-        },
-        {
-          "id": "6a9a77ca1c50ab00016421c3",
-          "author": "Domon",
-          "description": "抑制情绪或试图隐藏我们感受到的情绪，也会被证明是徒劳的。压抑情绪需要自控力，而自控力会随着时间的推移而减弱，最终会让我们不愉快的情绪更强烈或者情绪发泄更反复无常。",
-          "link": "https://www.domon.cn/2026-8yue-yue-du-shu-zhai/",
-          "publishedOn": "2026-09-04T07:52:25.000Z",
-          "wordCount": null,
-          "title": "2026年8月阅读书摘",
-          "imageUrl": null
-        },
-        {
-          "id": "6a7ae8e7babbaf0001f05ef5",
-          "author": "Domon",
-          "description": "为什么向下螺旋（消极情绪产生更多消极情绪）比向上螺旋（积极情绪产生更多积极情绪）更为常见。人们总是慢步向前，快步后退。",
-          "link": "https://www.domon.cn/2026-7yue-yue-du-shu-zhai/",
-          "publishedOn": "2026-08-14T07:52:19.000Z",
-          "wordCount": null,
-          "title": "2026年7月阅读书摘",
           "imageUrl": null
         }
       ]
@@ -3479,6 +3790,46 @@
       "feedUrl": "https://dusays.com/atom.xml",
       "siteUrl": "https://dusays.com/",
       "articles": [
+        {
+          "id": "https://dusays.com/posts/901/",
+          "author": null,
+          "description": "<blockquote>\n<p>我的 Memos 实例升到 26.11.3 之后，说说广场直接加载不出来了——v1 接口被整个拿掉。这篇把新版 API 的改动逐条捋清：地址怎么改、参数怎么调、哪些接口没了、迁的时候哪些坑必须避开。</p>\n</blockquote>",
+          "link": "https://dusays.com/posts/901/",
+          "publishedOn": "2026-12-03T16:00:00.000Z",
+          "wordCount": null,
+          "title": "Memos 升级把 API v1 砍了，说说广场这样迁过来",
+          "imageUrl": null
+        },
+        {
+          "id": "https://dusays.com/posts/900/",
+          "author": null,
+          "description": "<blockquote>\n<p>豆包最近长出了一个新形态，叫「小豆」。区别是以前你问它才答，现在它会自己找上门：该出门了提醒你、看中的东西降价了喊你、每天给你一份简报。这篇把它的玩法捋一遍。</p>\n</blockquote>",
+          "link": "https://dusays.com/posts/900/",
+          "publishedOn": "2026-11-27T16:00:00.000Z",
+          "wordCount": null,
+          "title": "我把日程、订位和降价提醒，都交给了一颗豆子",
+          "imageUrl": null
+        },
+        {
+          "id": "https://dusays.com/posts/899/",
+          "author": null,
+          "description": "<blockquote>\n<p>Looki 昨天的 DIARY 记了件挺逗的事：我深夜在厨房拿菜刀给椰子削皮，当夜宵。翻完这六天的记录，我发现白天的自己和深夜的自己，简直像两个人。这篇就顺着这些碎片段，写写我这段日子的原样。</p>\n</blockquote>",
+          "link": "https://dusays.com/posts/899/",
+          "publishedOn": "2026-11-21T16:00:00.000Z",
+          "wordCount": null,
+          "title": "凌晨一点，我在厨房开椰子",
+          "imageUrl": null
+        },
+        {
+          "id": "https://dusays.com/posts/898/",
+          "author": null,
+          "description": "<blockquote>\n<p>博客侧栏那页友情链接，我加了三年，也放了三年。名字、头像、一句话介绍，摆得整整齐齐，然后就没有然后了——谁上周写了新东西，谁半年没更新，我一个都不知道。最近把它改成了一条会自动往前走的时间线：50 个站点、489 篇文章，谁更新了就自己冒出来。这篇把这套东西是什么、怎么跑的、以及我这边踩过的坑都摊开写一遍。</p>\n</blockquote>",
+          "link": "https://dusays.com/posts/898/",
+          "publishedOn": "2026-11-15T16:00:00.000Z",
+          "wordCount": null,
+          "title": "免费服务友链朋友圈上线了",
+          "imageUrl": null
+        },
         {
           "id": "https://dusays.com/posts/897/",
           "author": null,
@@ -3578,106 +3929,6 @@
           "wordCount": null,
           "title": "开源的终点是收费：MinIO 砍掉 WebUI，Mattermost 限制聊天数量",
           "imageUrl": null
-        },
-        {
-          "id": "https://dusays.com/posts/887/",
-          "author": null,
-          "description": "<blockquote>\n<p>每天有大量重复工作占用我们的时间:批量重命名文件、爬取数据、发送邮件、操作 Excel、自动部署……学会用 Python 把这些重复任务自动化,<strong>每天节省 2-3 小时不是梦</strong>。本文通过 12 个真实案例,带你入门 Python 自动化。</p>\n</blockquote>",
-          "link": "https://dusays.com/posts/887/",
-          "publishedOn": "2026-09-10T16:00:00.000Z",
-          "wordCount": null,
-          "title": "Python 脚本自动化实战:让重复工作一键完成",
-          "imageUrl": null
-        },
-        {
-          "id": "https://dusays.com/archives/887/",
-          "author": null,
-          "description": "<blockquote>\n<p>每天有大量重复工作占用我们的时间:批量重命名文件、爬取数据、发送邮件、操作 Excel、自动部署……学会用 Python 把这些重复任务自动化,<strong>每天节省 2-3 小时不是梦</strong>。本文通过 12 个真实案例,带你入门 Python 自动化。</p>\n</blockquote>",
-          "link": "https://dusays.com/archives/887/",
-          "publishedOn": "2026-09-10T16:00:00.000Z",
-          "wordCount": null,
-          "title": "Python 脚本自动化实战:让重复工作一键完成",
-          "imageUrl": null
-        },
-        {
-          "id": "https://dusays.com/posts/886/",
-          "author": null,
-          "description": "<blockquote>\n<p>据 Akamai 报告,2026 年 Web 应用攻击同比增长 40%,其中<strong>注入攻击和身份认证失效</strong>占比最高。无论你是开发者还是运维,<strong>了解 Web 应用常见漏洞都是必修课</strong>。本文基于 OWASP Top 10(2021 版),通过真实案例 + 代码讲解,带你建立完整的 Web 安全防护意识。</p>\n</blockquote>",
-          "link": "https://dusays.com/posts/886/",
-          "publishedOn": "2026-09-04T16:00:00.000Z",
-          "wordCount": null,
-          "title": "Web 应用常见漏洞与防御:OWASP Top 10 实战讲解",
-          "imageUrl": null
-        },
-        {
-          "id": "https://dusays.com/archives/886/",
-          "author": null,
-          "description": "<blockquote>\n<p>据 Akamai 报告,2026 年 Web 应用攻击同比增长 40%,其中<strong>注入攻击和身份认证失效</strong>占比最高。无论你是开发者还是运维,<strong>了解 Web 应用常见漏洞都是必修课</strong>。本文基于 OWASP Top 10(2021 版),通过真实案例 + 代码讲解,带你建立完整的 Web 安全防护意识。</p>\n</blockquote>",
-          "link": "https://dusays.com/archives/886/",
-          "publishedOn": "2026-09-04T16:00:00.000Z",
-          "wordCount": null,
-          "title": "Web 应用常见漏洞与防御:OWASP Top 10 实战讲解",
-          "imageUrl": null
-        },
-        {
-          "id": "https://dusays.com/posts/885/",
-          "author": null,
-          "description": "<blockquote>\n<p>早上起床,窗帘自动拉开、咖啡机开始煮咖啡;下班回家,空调提前打开、灯光自动亮起;晚上睡觉,所有电器自动关闭、安防系统启动。这不是科幻电影,这是 <strong>Home Assistant</strong> 能给你的真实生活。本文手把手教你搭建一套稳定、强大的智能家居系统。</p>\n</blockquote>",
-          "link": "https://dusays.com/posts/885/",
-          "publishedOn": "2026-08-29T16:00:00.000Z",
-          "wordCount": null,
-          "title": "Home Assistant 智能家居搭建:从零打造自动化生活",
-          "imageUrl": null
-        },
-        {
-          "id": "https://dusays.com/archives/885/",
-          "author": null,
-          "description": "<blockquote>\n<p>早上起床,窗帘自动拉开、咖啡机开始煮咖啡;下班回家,空调提前打开、灯光自动亮起;晚上睡觉,所有电器自动关闭、安防系统启动。这不是科幻电影,这是 <strong>Home Assistant</strong> 能给你的真实生活。本文手把手教你搭建一套稳定、强大的智能家居系统。</p>\n</blockquote>",
-          "link": "https://dusays.com/archives/885/",
-          "publishedOn": "2026-08-29T16:00:00.000Z",
-          "wordCount": null,
-          "title": "Home Assistant 智能家居搭建:从零打造自动化生活",
-          "imageUrl": null
-        },
-        {
-          "id": "https://dusays.com/posts/884/",
-          "author": null,
-          "description": "<blockquote>\n<p>每天我们都在和 TCP/IP 打交道:刷网页、看视频、聊微信。但<strong>当 HTTP 请求到达服务器时,数据是怎么一层层”剥洋葱”传递的?</strong> 本文从最基础的概念讲起,带你穿透协议栈,理解每一次网络通信背后的原理。</p>\n</blockquote>",
-          "link": "https://dusays.com/posts/884/",
-          "publishedOn": "2026-08-23T16:00:00.000Z",
-          "wordCount": null,
-          "title": "从零理解 TCP/IP 协议栈:网络世界的通用语言",
-          "imageUrl": null
-        },
-        {
-          "id": "https://dusays.com/archives/884/",
-          "author": null,
-          "description": "<blockquote>\n<p>每天我们都在和 TCP/IP 打交道:刷网页、看视频、聊微信。但<strong>当 HTTP 请求到达服务器时,数据是怎么一层层”剥洋葱”传递的?</strong> 本文从最基础的概念讲起,带你穿透协议栈,理解每一次网络通信背后的原理。</p>\n</blockquote>",
-          "link": "https://dusays.com/archives/884/",
-          "publishedOn": "2026-08-23T16:00:00.000Z",
-          "wordCount": null,
-          "title": "从零理解 TCP/IP 协议栈:网络世界的通用语言",
-          "imageUrl": null
-        },
-        {
-          "id": "https://dusays.com/posts/883/",
-          "author": null,
-          "description": "<blockquote>\n<p>运维岗位竞争激烈,如何从众多候选人中脱颖而出?本文基于我多年招聘运维工程师的经验,从<strong>简历优化、技术准备、面试技巧、谈薪策略</strong>四个维度,系统讲解如何拿到心仪的 Offer。同时附上 50 道高频面试题,帮你全面备战。</p>\n</blockquote>",
-          "link": "https://dusays.com/posts/883/",
-          "publishedOn": "2026-08-17T16:00:00.000Z",
-          "wordCount": null,
-          "title": "运维工程师面试全攻略:从简历到 Offer 的完整指南",
-          "imageUrl": null
-        },
-        {
-          "id": "https://dusays.com/archives/883/",
-          "author": null,
-          "description": "<blockquote>\n<p>运维岗位竞争激烈,如何从众多候选人中脱颖而出?本文基于我多年招聘运维工程师的经验,从<strong>简历优化、技术准备、面试技巧、谈薪策略</strong>四个维度,系统讲解如何拿到心仪的 Offer。同时附上 50 道高频面试题,帮你全面备战。</p>\n</blockquote>",
-          "link": "https://dusays.com/archives/883/",
-          "publishedOn": "2026-08-17T16:00:00.000Z",
-          "wordCount": null,
-          "title": "运维工程师面试全攻略:从简历到 Offer 的完整指南",
-          "imageUrl": null
         }
       ]
     },
@@ -3694,9 +3945,9 @@
       "articles": []
     },
     {
-      "title": "牧尘的NAS小站",
+      "title": "牧尘的 NAS 小站",
       "feedUrl": "https://www.dreamlyn.cn/atom.xml",
-      "siteUrl": "https://www.dreamlyn.cn/atom.xml",
+      "siteUrl": "https://www.dreamlyn.cn/",
       "articles": []
     },
     {
@@ -3733,6 +3984,76 @@
       "feedUrl": "https://blog.xiaoz.org/feed",
       "siteUrl": "https://blog.xiaoz.org",
       "articles": [
+        {
+          "id": "https://blog.xiaoz.org/?p=23811",
+          "author": "xiaoz",
+          "description": "ZFM 是一款零 WebView 的原生文件管理器，基于 MyGo 原生渲染，支持 Windows 和 macOS，即将支持 Linux。",
+          "link": "https://blog.xiaoz.org/archives/23811",
+          "publishedOn": "2026-12-08T06:25:44.000Z",
+          "wordCount": null,
+          "title": "ZFM：一个零 WebView 的原生文件管理器，支持macOS / Windows",
+          "imageUrl": null
+        },
+        {
+          "id": "https://blog.xiaoz.org/?p=23793",
+          "author": "xiaoz",
+          "description": "在 MacBook Air M3 上对比 ZPad 0.7.2、CotEditor 5.0.3 与 Notepad-- 3.8.0 的内存占用：空载、打开 50MB 和 100MB 大文件及关闭文件…",
+          "link": "https://blog.xiaoz.org/archives/23793",
+          "publishedOn": "2026-11-26T06:59:03.000Z",
+          "wordCount": null,
+          "title": "ZPad 文本编辑器与 CotEditor、Notepad– 编辑器内存占用对比",
+          "imageUrl": null
+        },
+        {
+          "id": "https://blog.xiaoz.org/?p=23780",
+          "author": "xiaoz",
+          "description": "基于 MyGo 框架开发的 ZPad 是一款免费开源的跨平台原生文本编辑器，无 WebView，支持 macOS、Windows、Linux，具备分屏、Markdown 预览、多主题与编码自动检测…",
+          "link": "https://blog.xiaoz.org/archives/23780",
+          "publishedOn": "2026-11-24T07:19:14.000Z",
+          "wordCount": null,
+          "title": "我做了个原生轻量文本编辑器 ZPad：没有 WebView，跨平台原生渲染",
+          "imageUrl": null
+        },
+        {
+          "id": "https://blog.xiaoz.org/?p=23756",
+          "author": "xiaoz",
+          "description": "说实话 xiaoz 用过的 AI 网关不少，从new-api、Bifrost、octopus 到这次的gpt-load，我都认真的用过一段时间，最终大概率会留下 gpt-load 作为个人长期使用的 AI 网关，原因很简单，功能正好切中我的需求，内存占用也不高。gpt-load 是干嘛的？GPT-L",
+          "link": "https://blog.xiaoz.org/archives/23756",
+          "publishedOn": "2026-11-19T06:52:01.000Z",
+          "wordCount": null,
+          "title": "适合个人或小团队的自建 AI 网关 gpt-load ，附安装说明和简单对比",
+          "imageUrl": null
+        },
+        {
+          "id": "https://blog.xiaoz.org/?p=23750",
+          "author": "xiaoz",
+          "description": "目前博主所了解的ChatGPT 充值渠道大概分三种：官网直充、App 内购、人民币代充，要说难度最小的还是第三方代充，完全不用折腾，非常适合职场人，最近发现一个第三方ChatGPT代充服务：小小 AI 就非常简单。一、自行充值如果您准备自行通过官网渠道开通ChatGPT，通常需要准备：海外发行的借记",
+          "link": "https://blog.xiaoz.org/archives/23750",
+          "publishedOn": "2026-11-18T08:44:42.000Z",
+          "wordCount": null,
+          "title": "没有海外信用卡，怎么给 ChatGPT 充值？最简单的方案来了",
+          "imageUrl": null
+        },
+        {
+          "id": "https://blog.xiaoz.org/?p=23731",
+          "author": "xiaoz",
+          "description": "SSHYard 是一款免费开源 SSH / SFTP 客户端，支持 macOS、Windows 和 Linux三大平台，和大多数跨平台软件不同的是SSHYard并不依赖WebView，而是通过Golang进行原生绘制，从而拥有更好的性能和更低的占用，该软件基于MyGO框架开发。SSHYard官网：h",
+          "link": "https://blog.xiaoz.org/archives/23731",
+          "publishedOn": "2026-11-16T02:04:50.000Z",
+          "wordCount": null,
+          "title": "SSHYard：纯原生渲染的开源跨平台 AI SSH 客户端",
+          "imageUrl": null
+        },
+        {
+          "id": "https://blog.xiaoz.org/?p=23721",
+          "author": "xiaoz",
+          "description": "最近在朋友的推荐下发现一个GPT 代充网站，适合不想自己折腾 ChatGPT 充值的朋友，只需要支付宝/微信就能搞定 GPT 代充，如果是企业采购的话还支持签订合同，开具发票，同时提供30天质保，售后无忧。ChatGPT代充地址：https://www.getplus.ai/为什么用代充？亲自折腾过",
+          "link": "https://blog.xiaoz.org/archives/23721",
+          "publishedOn": "2026-11-11T06:47:09.000Z",
+          "wordCount": null,
+          "title": "2026 年 ChatGPT 会员充值指南：支付宝/微信就能搞定 GPT 代充",
+          "imageUrl": null
+        },
         {
           "id": "https://blog.xiaoz.org/?p=23698",
           "author": "xiaoz",
@@ -3872,36 +4193,6 @@
           "wordCount": null,
           "title": "我做了一个免费SVG工具箱：一句话就能生成SVG图标",
           "imageUrl": null
-        },
-        {
-          "id": "https://blog.xiaoz.org/?p=23473",
-          "author": "xiaoz",
-          "description": "最近xiaoz花了几天时间，做了一个新产品 —— AI Pulse（全球 AI 简报）。它会实时抓取 X 上的全球 AI 动态，重点盯着 OpenAI（ChatGPT）、Anthropic（Claude）、Google Gemini 等官方账号，消息一手可靠。不用刷 X，打开 AI Pulse，就能",
-          "link": "https://blog.xiaoz.org/archives/23473",
-          "publishedOn": "2026-09-03T03:35:00.000Z",
-          "wordCount": null,
-          "title": "我做了个全球 AI 简报：不刷 X，也能跟上最新 AI 动态",
-          "imageUrl": null
-        },
-        {
-          "id": "https://blog.xiaoz.org/?p=23464",
-          "author": "xiaoz",
-          "description": "普通家用轿车，一般新购后6年免检，博主的代步车今年正好第6年，到了需要首次车检的时间。之前没有做过车检，没啥经验，网上大概了解后自行去完成了车检，踩了一些坑，用这篇文章分享下我的整个车检过程。注意：博主在成都地区，为5座普通小型轿车，其它地区或车型不一定适用。随着时间推移，不确保信息是否发生变更，以",
-          "link": "https://blog.xiaoz.org/archives/23464",
-          "publishedOn": "2026-08-27T07:23:54.000Z",
-          "wordCount": null,
-          "title": "成都普通家用轿车：车检流程分享",
-          "imageUrl": null
-        },
-        {
-          "id": "https://blog.xiaoz.org/?p=23349",
-          "author": "xiaoz",
-          "description": "最近有一个很火的智能体Pi Agent，它因小巧、轻量、可扩展性强而出圈，于是xiaoz去了解了下Pi Agent基本思路，再根据这些思路，用Golang开发了一个同样小巧、轻量的智能体Zlite，于是下这篇文章分享和记录AI智能开发的思路和一些经验。提示：以下内容是根据自己的开发经验和对Agent",
-          "link": "https://blog.xiaoz.org/archives/23349",
-          "publishedOn": "2026-08-17T14:56:28.000Z",
-          "wordCount": null,
-          "title": "关于AI智能体开发的一些思路和经验分享",
-          "imageUrl": null
         }
       ]
     },
@@ -3934,16 +4225,6 @@
           "publishedOn": "2026-09-16T14:37:30.000Z",
           "wordCount": null,
           "title": "别慌！没事的 — KSK-2024 DNSSEC 根密钥轮换",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.txisfine.cn/archives/4ecfa762.html",
-          "author": null,
-          "description": "从 2014 年起，我开始用现在这个域名写博客，期间使用过 WordPress、emlog、Typecho 等 PHP 类博客框架，静态博客框架 Hexo，以及现在的 Astro。 自从使用 Hexo 之后，博客便不再有后端了。那时所有的书写工作都在 IDE 中完成，每次要写东西，只需在本地执行 git pull 获取最新内容即可。后来 CODING.NET 推出了 WebIDE，我的书写习惯便逐...",
-          "link": "https://www.txisfine.cn/archives/4ecfa762.html",
-          "publishedOn": "2026-09-06T13:05:43.000Z",
-          "wordCount": null,
-          "title": "给静态博客增加一个AI Native的后台",
           "imageUrl": null
         }
       ]
