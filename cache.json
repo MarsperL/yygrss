@@ -6,6 +6,20 @@
       "siteUrl": "https://yyg.js.cool/",
       "articles": [
         {
+          "id": "https://yyg.js.cool/yyg/6225a46f/",
+          "author": "云野阁",
+          "description": "偶然间发现了苏州的鲜肉月饼，作为一个北方人，鲜肉和月饼能结合到一块，让我倍感好奇。我看大都推荐胥城和长发西饼的，就都去买了尝尝。\n我去店里的时候发现无论是胥城还是长发的，都是用一个大型的电饼铛一样的设备进行烤制的。烤制好的鲜肉月饼外面的酥皮包裹着肉馅，很香很酥脆。胥城和长发的酥皮都很脆，胥城的尝起来更肉的颗粒感更足一些。都还不错，感觉和水煎包有点相似。（带有印记的是长发的）\n\n<img src=\"/yyg/6225a46f/2.jpg\" class=\"\"",
+          "link": "https://yyg.js.cool/yyg/6225a46f/",
+          "publishedOn": "2026-10-19T13:08:41.000Z",
+          "wordCount": null,
+          "title": "游食记（一）",
+          "enclosure": {
+            "url": "https://www.yumus.cn/api/?target=img&brand=360&type=3",
+            "type": "application/octet-stream"
+          },
+          "imageUrl": null
+        },
+        {
           "id": "https://yyg.js.cool/yyg/1f2debe5/",
           "author": "云野阁",
           "description": "今年的秋天带了点桂花的香甜，也算是入乡随俗了，就是感觉重阳糕有点齁甜了\n<img src=\"/yyg/1f2debe5/1.jpg\" class=\"\"",
@@ -80,6 +94,16 @@
       "siteUrl": "https://daverupert.com",
       "articles": [
         {
+          "id": "https://daverupert.com/2026/12/vibe-check-44/",
+          "author": null,
+          "description": "It’s been a Fall to remember around the Rupert household. I know an entire semester has passed since my last update and we’ve already passed the threshold of Winter and are hurtling into the new year, but it’s worth it to me to remember a rather musical season of life.\nI’m also in Arizona for Christmas at my in-laws and I locked my work computer in a safe in Austin, my kids are fully entertained by cousins, so I’ve got some spare time and brain cells to spend on blogging.\nOtis got Weezer’d!\nI took my son Otis to see Weezer and this happened…\n\nWe bought our Weezer tickets earlier in the year. Otis was looking forward to the concert all year but on that fateful Sunday Otis was in bed at 5:45pm sick and the concert started at 7pm. My wife even suggested I invite a friend instead, but no. Hell…",
+          "link": "https://daverupert.com/2026/12/vibe-check-44/",
+          "publishedOn": "2026-12-27T22:33:00.000Z",
+          "wordCount": null,
+          "title": "Vibe Check №44",
+          "imageUrl": null
+        },
+        {
           "id": "https://daverupert.com/2026/11/conventional-commit-rules-everything-around-me/",
           "author": null,
           "description": "There’s a community standard out there called Conventional Commit for structured git-commit messages. If you don’t know about it already, it recommends a strict type(scope?): description format for describing a code change in a repo.\nA normal git commit history might look like this:\n> git log --oneline\n\n9d30ff6 fix typo\n3062496 oops\nd0b38ad shit\nb5f8df7 redesign site\n\nThat’s all well and good, but lacks a bit of structure and detail for a big project with lots of contributors. That’s where Conventional Commit comes in. Instead of a git-commit message like add login page, it might look like this:\nfeat: add user login endpoint\n\nOr you can “scope” it to a particular section of your application:\nfeat(auth): add user login endpoint\n\nThere’s even a ! flag to signal a breaking change to your cowo…",
@@ -137,16 +161,6 @@
           "publishedOn": "2026-10-06T15:36:00.000Z",
           "wordCount": null,
           "title": "Recursion is DEAD and HTML killed it",
-          "imageUrl": null
-        },
-        {
-          "id": "https://daverupert.com/2026/09/play-tupo/",
-          "author": null,
-          "description": "“Triple Threat” Josh Collinsworth has a brand new daily puzzler game called Tupo. On it’s surface it looks like a simplified 4×4 Sudoku block but with colored squares. That is the foundation for a simple ruleset:\nEvery row and column contains each number exactly once\nEvery row and column contains each color exactly once\nEvery number + color combination appears exactly once\nMini Sudoku with colors. Got it. How hard could it be?\nHahahahahahahahahaha. You naive bastard.\nIt’s deceptively difficult and then right when you get the hang of it, it jumps to a 5×5 grid on Friday. Simple yet complex is a difficult design concept to achieve and Josh did a great job. I got a sneak peek of the game a couple weeks ago and it quickly earned the top spot in my daily puzzle playlist. Before Inkwell Games, before Clues by Sam, I play Tupo. If you’re a fan of daily puzzlers, try Tupo. It won’t disappoint.\n→ Play Tupo",
-          "link": "https://daverupert.com/2026/09/play-tupo/",
-          "publishedOn": "2026-09-27T15:26:00.000Z",
-          "wordCount": null,
-          "title": "Tupo",
           "imageUrl": null
         }
       ]
@@ -941,6 +955,46 @@
       "siteUrl": "https://www.virtualizationhowto.com/",
       "articles": [
         {
+          "id": "https://www.virtualizationhowto.com/?p=318682",
+          "author": "Brandon Lee",
+          "description": "If there is one area that I am keenly interested in with hypervisors available these days, it is storage. Proxmox has had a banner year in 2026 when it comes…\nThe post This Open-Source KVM Hypervisor Does Shared Storage Better Than Proxmox appeared first on Virtualization Howto.",
+          "link": "https://www.virtualizationhowto.com/2026/12/this-open-source-kvm-hypervisor-does-shared-storage-better-than-proxmox/",
+          "publishedOn": "2026-12-29T12:45:00.000Z",
+          "wordCount": null,
+          "title": "This Open-Source KVM Hypervisor Does Shared Storage Better Than Proxmox",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.virtualizationhowto.com/?p=318656",
+          "author": "Brandon Lee",
+          "description": "Have you ever wondered what it would cost to run your home lab in the cloud? I was recently looking at my power consumption for running my home lab 24/7…\nThe post I Priced My Home Lab in the Cloud and Got a $94,000 Reality Check appeared first on Virtualization Howto.",
+          "link": "https://www.virtualizationhowto.com/2026/12/i-priced-my-home-lab-in-the-cloud-and-got-a-94000-reality-check/",
+          "publishedOn": "2026-12-28T12:45:00.000Z",
+          "wordCount": null,
+          "title": "I Priced My Home Lab in the Cloud and Got a $94,000 Reality Check",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.virtualizationhowto.com/?p=318623",
+          "author": "Brandon Lee",
+          "description": "One of the things that has changed quite a bit for me over the course of 2026 is the operating systems I am running in the home lab. For a…\nThe post My 5 Favorite Home Lab Operating Systems going into 2027 appeared first on Virtualization Howto.",
+          "link": "https://www.virtualizationhowto.com/2026/12/my-5-favorite-home-lab-operating-systems-going-into-2027/",
+          "publishedOn": "2026-12-27T12:45:00.000Z",
+          "wordCount": null,
+          "title": "My 5 Favorite Home Lab Operating Systems going into 2027",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.virtualizationhowto.com/?p=318606",
+          "author": "Brandon Lee",
+          "description": "One of the trends that I have followed and personally implemented in my home lab is migrating to all mini PCs as servers for my home lab workloads. The Minisforum…\nThe post Minisforum Teases MS-A3 Ultra and a 192GB Mini PC for Home Labs in 2027 appeared first on Virtualization Howto.",
+          "link": "https://www.virtualizationhowto.com/2026/12/minisforum-teases-ms-a3-ultra-and-a-192gb-mini-pc-for-home-labs-in-2027/",
+          "publishedOn": "2026-12-26T12:45:00.000Z",
+          "wordCount": null,
+          "title": "Minisforum Teases MS-A3 Ultra and a 192GB Mini PC for Home Labs in 2027",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.virtualizationhowto.com/?p=318584",
           "author": "Brandon Lee",
           "description": "It’s hard to believe we are already coming up on the last weekend of 2026. Many of the tools I run in my home lab today are so much different…\nThe post 5 Home Lab Projects to Try This Weekend: December 25, 2026 appeared first on Virtualization Howto.",
@@ -1339,46 +1393,6 @@
           "wordCount": null,
           "title": "6 Home Lab Projects to Try This Weekend: October 2, 2026",
           "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=316169",
-          "author": "Brandon Lee",
-          "description": "One of the primary learning exercises that I think can benefit most in the home lab is getting more familiar with Linux. Linux though, has a way of letting you…\nThe post 7 Linux Commands Most People Discover Too Late in Their Home Lab appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/10/7-linux-commands-most-people-discover-too-late-in-their-home-lab/",
-          "publishedOn": "2026-10-01T12:29:01.000Z",
-          "wordCount": null,
-          "title": "7 Linux Commands Most People Discover Too Late in Their Home Lab",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=316151",
-          "author": "Brandon Lee",
-          "description": "Most of you like me, have probably used VLANs in the home lab for many years now as this is a representation of what we do in production. We use…\nThe post Your Home Lab VLANs May Not Be Isolated Without This Firewall Configuration appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/09/your-home-lab-vlans-may-not-be-isolated-without-this-firewall-configuration/",
-          "publishedOn": "2026-09-30T12:17:48.000Z",
-          "wordCount": null,
-          "title": "Your Home Lab VLANs May Not Be Isolated Without This Firewall Configuration",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=316124",
-          "author": "Brandon Lee",
-          "description": "We have seen an explosion of dashboards for Proxmox VE Server that hold the promise of giving us a more modern view of Proxmox. There are many really good ones…\nThe post I Tried This New Proxmox Dashboard, and the Self-Service Features Got My Attention appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/09/i-tried-this-new-proxmox-dashboard-and-the-self-service-features-got-my-attention/",
-          "publishedOn": "2026-09-29T12:10:00.000Z",
-          "wordCount": null,
-          "title": "I Tried This New Proxmox Dashboard, and the Self-Service Features Got My Attention",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.virtualizationhowto.com/?p=316094",
-          "author": "Brandon Lee",
-          "description": "I recently finished building a new TrueNAS configuration for use with my Proxmox VE server for additional iSCSI storage in the home lab. Take a look at my build post…\nThe post I Put TrueNAS on a Grafana Dashboard. Then It Showed 12.7 PB of ARC. appeared first on Virtualization Howto.",
-          "link": "https://www.virtualizationhowto.com/2026/09/i-put-truenas-on-a-grafana-dashboard-then-it-showed-12-7-pb-of-arc/",
-          "publishedOn": "2026-09-28T12:36:40.000Z",
-          "wordCount": null,
-          "title": "I Put TrueNAS on a Grafana Dashboard. Then It Showed 12.7 PB of ARC.",
-          "imageUrl": null
         }
       ]
     },
@@ -1387,6 +1401,176 @@
       "feedUrl": "https://collabnix.com/feed/",
       "siteUrl": "https://collabnix.com/",
       "articles": [
+        {
+          "id": "https://collabnix.com/?p=77711",
+          "author": "Collabnix Team",
+          "description": "How a Learning Management System helps teams keep courses current, assign training by role, schedule sessions, and track progress.\nThe post How a Learning Management System Streamlines Training Delivery appeared first on Collabnix.",
+          "link": "https://collabnix.com/how-a-learning-management-system-streamlines-training-delivery/",
+          "publishedOn": "2026-12-30T01:17:00.000Z",
+          "wordCount": null,
+          "title": "How a Learning Management System Streamlines Training Delivery",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-cloud-sandbox-web-console-review-or-run-repo/",
+          "author": "Collabnix Team",
+          "description": "Use the Docker Sandboxes web console to have Claude Code audit a repository or build and preview it from a Shell kit sandbox, then copy the results to your laptop with the sbx CLI, all without cloning anything locally.\nThe post Review or Run Any Repo in a Docker Cloud Sandbox from Your Browser: Claude Code Audits, Shell Kit Builds and Cloud File Copies with sbx appeared first on Collabnix.",
+          "link": "https://collabnix.com/docker-cloud-sandbox-web-console-review-or-run-repo/",
+          "publishedOn": "2026-12-29T15:33:47.000Z",
+          "wordCount": null,
+          "title": "Review or Run Any Repo in a Docker Cloud Sandbox from Your Browser: Claude Code Audits, Shell Kit Builds and Cloud File Copies with sbx",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=77702",
+          "author": "Collabnix Team",
+          "description": "A stray comma in kubectl create ingress --rule used to drop TLS with no error. Kubernetes 1.38 rejects it, and also refuses secret names with dots. Check your scripts.\nThe post kubectl create ingress: The Extra Comma That Drops TLS, Fixed in Kubernetes 1.38 appeared first on Collabnix.",
+          "link": "https://collabnix.com/kubectl-create-ingress-extra-comma-drops-tls-1-38/",
+          "publishedOn": "2026-12-29T14:02:38.000Z",
+          "wordCount": null,
+          "title": "kubectl create ingress: The Extra Comma That Drops TLS, Fixed in Kubernetes 1.38",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=77700",
+          "author": "Collabnix Team",
+          "description": "The Docker CLI can report how long every command takes. Turn it on with one variable, read it with a 30-line Python script, and see what the exit code field gets wrong.\nThe post Time Every Docker Command with the CLI’s Built-In OpenTelemetry (No Collector Needed) appeared first on Collabnix.",
+          "link": "https://collabnix.com/docker-cli-opentelemetry-time-every-command/",
+          "publishedOn": "2026-12-29T14:02:14.000Z",
+          "wordCount": null,
+          "title": "Time Every Docker Command with the CLI’s Built-In OpenTelemetry (No Collector Needed)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-sandboxes-sdk-processes-output-go-typescript/",
+          "author": "Collabnix Team",
+          "description": "A hands-on walkthrough of the Docker Sandboxes SDK Processes and output guide: run short commands, start tagged background jobs, stream or poll their output, and stop them from another client in Go and TypeScript.\nThe post Docker Sandboxes SDK: Run, Stream, and Reattach to Sandbox Processes in Go and TypeScript appeared first on Collabnix.",
+          "link": "https://collabnix.com/docker-sandboxes-sdk-processes-output-go-typescript/",
+          "publishedOn": "2026-12-29T13:59:23.000Z",
+          "wordCount": null,
+          "title": "Docker Sandboxes SDK: Run, Stream, and Reattach to Sandbox Processes in Go and TypeScript",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=77668",
+          "author": "Collabnix Team",
+          "description": "The Uno R3 cannot run Docker containers, but the Arduino UNO Q can. See how its Linux side works, what it costs, and what to check on speed and power.\nThe post An Arduino That Runs Docker: Ivrea’s Board Gets a Linux Side appeared first on Collabnix.",
+          "link": "https://collabnix.com/arduino-uno-q-runs-docker-containers/",
+          "publishedOn": "2026-12-29T08:16:06.000Z",
+          "wordCount": null,
+          "title": "An Arduino That Runs Docker: Ivrea’s Board Gets a Linux Side",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=77664",
+          "author": "Collabnix Team",
+          "description": "Fresh GitHub Actions runners rebuild every Docker layer from scratch. Here are three ways to keep the build cache between runs, and how to choose between them.\nThe post Why Docker Builds Take 20 Minutes on GitHub Actions (and How to Speed Them Up) appeared first on Collabnix.",
+          "link": "https://collabnix.com/why-docker-builds-take-20-minutes-on-github-actions/",
+          "publishedOn": "2026-12-28T05:07:07.000Z",
+          "wordCount": null,
+          "title": "Why Docker Builds Take 20 Minutes on GitHub Actions (and How to Speed Them Up)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-sandboxes-rest-api-curl-local-socket-cloud/",
+          "author": "Collabnix Team",
+          "description": "Create a sandbox, run a command and delete it with nothing but curl, first through the sbx daemon socket and then against Docker Cloud Sandboxes. A walkthrough of the new Sandboxes REST API quickstart with a realistic smoke check scenario.\nThe post Drive Docker Sandboxes with Plain HTTP: The Sandboxes REST API over the Local Socket and Docker Cloud appeared first on Collabnix.",
+          "link": "https://collabnix.com/docker-sandboxes-rest-api-curl-local-socket-cloud/",
+          "publishedOn": "2026-12-27T06:06:59.000Z",
+          "wordCount": null,
+          "title": "Drive Docker Sandboxes with Plain HTTP: The Sandboxes REST API over the Local Socket and Docker Cloud",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=77645",
+          "author": "Collabnix Team",
+          "description": "A bad subuid range or one stuck Pod can stop the kubelet after upgrading to 1.38, 1.37.3, 1.36.7 or 1.35.11. Check your nodes with a tested script.\nThe post Kubernetes User Namespaces: The subuid Range That Stops the New kubelet From Starting appeared first on Collabnix.",
+          "link": "https://collabnix.com/kubernetes-1-38-kubelet-subuid-range-user-namespaces/",
+          "publishedOn": "2026-12-27T03:38:39.000Z",
+          "wordCount": null,
+          "title": "Kubernetes User Namespaces: The subuid Range That Stops the New kubelet From Starting",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=77643",
+          "author": "Collabnix Team",
+          "description": "Docker 29.10 adds a status code to pull errors in the Engine API stream. See it with a fake registry, plus a tested script that catches hidden 429s.\nThe post Docker 29.10 Pull Errors Now Carry a Status Code (and the 429 It Still Hides) appeared first on Collabnix.",
+          "link": "https://collabnix.com/docker-29-10-pull-errors-status-code-429/",
+          "publishedOn": "2026-12-27T03:38:37.000Z",
+          "wordCount": null,
+          "title": "Docker 29.10 Pull Errors Now Carry a Status Code (and the 429 It Still Hides)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/opencode-docker-sandboxes-sbx-provider-keys-zen-local-models/",
+          "author": "Collabnix Team",
+          "description": "Run the OpenCode agent inside a Docker Sandboxes microVM with the sbx CLI. Keep provider, Copilot and OpenCode Zen keys on the host, scope them per sandbox, and try local models with --model.\nThe post Run OpenCode in Docker Sandboxes: Host-Side Provider Keys, OpenCode Zen Custom Secrets and Local Models with sbx appeared first on Collabnix.",
+          "link": "https://collabnix.com/opencode-docker-sandboxes-sbx-provider-keys-zen-local-models/",
+          "publishedOn": "2026-12-27T03:35:09.000Z",
+          "wordCount": null,
+          "title": "Run OpenCode in Docker Sandboxes: Host-Side Provider Keys, OpenCode Zen Custom Secrets and Local Models with sbx",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-sandboxes-build-custom-agent-workload-kit/",
+          "author": "Collabnix Team",
+          "description": "Package Claude Code on your own Linux base image as a Docker Sandboxes workload kit, with a pinned agent version, per-sandbox model choice, proxy-managed API keys and team instructions, then publish it with Buildx.\nThe post Build a Custom Agent Workload Kit for Docker Sandboxes: Claude Code on UBI 9 with Proxy-Managed Keys appeared first on Collabnix.",
+          "link": "https://collabnix.com/docker-sandboxes-build-custom-agent-workload-kit/",
+          "publishedOn": "2026-12-26T10:11:20.000Z",
+          "wordCount": null,
+          "title": "Build a Custom Agent Workload Kit for Docker Sandboxes: Claude Code on UBI 9 with Proxy-Managed Keys",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=77624",
+          "author": "Collabnix Team",
+          "description": "Uninstall Ollama on Ubuntu or any Linux distro. Remove the service, binary, models, user and Docker volumes, then check that it is gone.\nThe post How to Uninstall Ollama on Linux and Ubuntu (2027 Guide) appeared first on Collabnix.",
+          "link": "https://collabnix.com/uninstall-ollama-linux-ubuntu/",
+          "publishedOn": "2026-12-26T07:18:01.000Z",
+          "wordCount": null,
+          "title": "How to Uninstall Ollama on Linux and Ubuntu (2027 Guide)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=77621",
+          "author": "Ajeet Raina",
+          "description": "A Jetson AGX Thor can have a working GPU driver and still have no CUDA compiler, cuDNN, TensorRT or VPI. The nvidia-jetpack package adds them. This guide installs it with apt, sets up power and Docker, then tests the GPU. The examples come from a Thor Developer Kit running Ubuntu 24.04.3 and Jetson Linux R38.2, […]\nThe post How to install and configure JetPack 7 on Jetson AGX Thor appeared first on Collabnix.",
+          "link": "https://collabnix.com/how-to-install-and-configure-jetpack-7-on-jetson-agx-thor/",
+          "publishedOn": "2026-12-26T06:54:35.000Z",
+          "wordCount": null,
+          "title": "How to install and configure JetPack 7 on Jetson AGX Thor",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/docker-sandboxes-sdk-persistent-volumes-host-mounts/",
+          "author": "Collabnix Team",
+          "description": "A hands-on walkthrough of the new Docker Sandboxes SDK storage guide: create managed volumes that outlive a sandbox, attach them by ID, and mount a host directory as the workspace from Go or TypeScript, with the local and Cloud differences that matter.\nThe post Persistent Volumes and Host Mounts with the Docker Sandboxes SDK: Reuse Build Caches and Mount Local Workspaces from Go and TypeScript appeared first on Collabnix.",
+          "link": "https://collabnix.com/docker-sandboxes-sdk-persistent-volumes-host-mounts/",
+          "publishedOn": "2026-12-26T06:08:21.000Z",
+          "wordCount": null,
+          "title": "Persistent Volumes and Host Mounts with the Docker Sandboxes SDK: Reuse Build Caches and Mount Local Workspaces from Go and TypeScript",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=77606",
+          "author": "Collabnix Team",
+          "description": "Kubernetes 1.38 can set the file owner of mounted Secrets and ConfigMaps with defaultUser. See test results with an SSH key, and why fsGroup can break it.\nThe post Kubernetes 1.38 defaultUser: Mount Secrets Your Non-Root App Can Own appeared first on Collabnix.",
+          "link": "https://collabnix.com/kubernetes-1-38-defaultuser-secret-file-owner/",
+          "publishedOn": "2026-12-26T06:04:54.000Z",
+          "wordCount": null,
+          "title": "Kubernetes 1.38 defaultUser: Mount Secrets Your Non-Root App Can Own",
+          "imageUrl": null
+        },
+        {
+          "id": "https://collabnix.com/?p=77604",
+          "author": "Collabnix Team",
+          "description": "Docker 29.10 stops containers from opening 12 old socket families. See the change in action, and use a tested script to check your custom seccomp profile.\nThe post Docker 29.10 Blocks 12 Old Socket Families: Check Your Custom Seccomp Profile appeared first on Collabnix.",
+          "link": "https://collabnix.com/docker-29-10-seccomp-blocks-old-socket-families/",
+          "publishedOn": "2026-12-26T06:04:51.000Z",
+          "wordCount": null,
+          "title": "Docker 29.10 Blocks 12 Old Socket Families: Check Your Custom Seccomp Profile",
+          "imageUrl": null
+        },
         {
           "id": "https://collabnix.com/?p=77594",
           "author": "Collabnix Team",
@@ -3376,16 +3560,6 @@
           "wordCount": null,
           "title": "RAG vs Fine-Tuning: Which Should You Use for Your AI App?",
           "imageUrl": null
-        },
-        {
-          "id": "https://collabnix.com/using-function-calling-to-build-ai-agents-with-openai-and-claude/",
-          "author": "Collabnix Team",
-          "description": "Discover how to build intelligent AI agents using OpenAI and Claude with function calling, enabling dynamic and autonomous operational capabilities.",
-          "link": "https://collabnix.com/using-function-calling-to-build-ai-agents-with-openai-and-claude/",
-          "publishedOn": "2026-09-29T05:56:50.000Z",
-          "wordCount": null,
-          "title": "Using Function Calling to Build AI Agents with OpenAI and Claude",
-          "imageUrl": null
         }
       ]
     },
@@ -3450,7 +3624,18 @@
       "title": "This Cute World",
       "feedUrl": "https://thiscute.world/index.xml",
       "siteUrl": "https://thiscute.world/",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://thiscute.world/posts/2026-summary/?utm_source=atom_feed",
+          "author": null,
+          "description": "<p>去年开始在老家乡下远程工作后，我在去各种地方的路上所花的时间也渐渐多了起来。今年也同样，去了好多地方，点了 3D 打印之类的全新技能点，开始重视身材管理，还首次尝试了相亲。</p>\n<p>总体而言，今年是更沉稳的一年，没有去年那么多外在的变动。这一年我把目光更多转向内在与更大尺度的世界：AI 的浪潮，以及人的一生应该如何度过。</p>",
+          "link": "https://thiscute.world/posts/2026-summary/?utm_source=atom_feed",
+          "publishedOn": "2026-12-27T14:05:05.000Z",
+          "wordCount": null,
+          "title": "我的 2026 - 且行且寻",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "一颗小树",
@@ -3610,6 +3795,51 @@
       "feedUrl": "https://bluehe.cn/rss.xml",
       "siteUrl": "https://bluehe.cn/",
       "articles": [
+        {
+          "id": "tag:bluehe.cn,2026:6202",
+          "author": "云心怀鹤",
+          "description": "2026年12月6号，天气一般，我们前往广西壮族自治区博物馆看特展，也是消磨时间了，在抖音总能刷到汉代旺财，它是展品：绿釉立姿红陶狗，从河南省远到而来。 展名“九州攸同”出自《《尚书》·禹贡》，用周秦汉唐的文物串起三千多年中华文明从礼制、统一到开放融合的脉...",
+          "link": "https://bluehe.cn/archives/jiuzhou-youtong",
+          "publishedOn": "2026-12-29T14:46:00.000Z",
+          "wordCount": null,
+          "title": "九州攸同",
+          "enclosure": {
+            "url": "https://bluehe.cn/usr/uploads/2026/12/IMG_20261206_135814.webp",
+            "length": "209186",
+            "type": "image/webp"
+          },
+          "imageUrl": "https://bluehe.cn/usr/uploads/2026/12/IMG_20261206_135814.webp"
+        },
+        {
+          "id": "tag:bluehe.cn,2026:6198",
+          "author": "云心怀鹤",
+          "description": "我的牙齿很容易烂，从初中就开始补了下颌的后面大磨牙，而从小母亲对我的牙齿很重视，在每个阶段需要拔牙的时候，都用各自法子鼓励，强迫着我拔掉需要换牙，比如拔掉牙齿后奖励拼图，没错就是类似乐高的那种，可以按照图纸组合，很喜欢这类。",
+          "link": "https://bluehe.cn/archives/wisdom-tooth-guide",
+          "publishedOn": "2026-12-28T14:11:00.000Z",
+          "wordCount": null,
+          "title": "智齿直接拔，还是用到不能用在拔？",
+          "enclosure": {
+            "url": "https://bluehe.cn/usr/uploads/2026/12/%E6%8B%BC%E5%9B%BE%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90.webp",
+            "length": "160206",
+            "type": "image/webp"
+          },
+          "imageUrl": "https://bluehe.cn/usr/uploads/2026/12/%E6%8B%BC%E5%9B%BE%E5%9B%BE%E7%89%87%E7%94%9F%E6%88%90.webp"
+        },
+        {
+          "id": "tag:bluehe.cn,2026:6193",
+          "author": "云心怀鹤",
+          "description": "看到那么多博主自己用ai完善出了很多优秀的Hugo、Emlog、WordPress、Typecho等主题，我心里也是眼见痒痒的，所以决定重构完成主题「素笺」，副题为「一页素笺，慢火煮寻常」，以此来表达我的主题含义。",
+          "link": "https://bluehe.cn/archives/sujian-overview",
+          "publishedOn": "2026-12-26T05:48:00.000Z",
+          "wordCount": null,
+          "title": "Typecho主题「Sujian」：一页素笺，慢火煮寻常",
+          "enclosure": {
+            "url": "https://bluehe.cn/usr/uploads/2026/12/screenshot.webp",
+            "length": "3166",
+            "type": "image/webp"
+          },
+          "imageUrl": "https://bluehe.cn/usr/uploads/2026/12/screenshot.webp"
+        },
         {
           "id": "tag:bluehe.cn,2026:6176",
           "author": "云心怀鹤",
@@ -3993,6 +4223,16 @@
       "siteUrl": "https://dusays.com/",
       "articles": [
         {
+          "id": "https://dusays.com/posts/905/",
+          "author": null,
+          "description": "<blockquote>\n<p>最近把 nsfw-api 从 InceptionV3 升级到 MobileNetV2Mid，同时补齐图片格式、优化处理链路。速度提升很直观，但这次改造更重要的收获，是重新明确了图片审核方案的验收顺序：先准度，再格式，最后才是速度。</p>\n</blockquote>",
+          "link": "https://dusays.com/posts/905/",
+          "publishedOn": "2026-12-27T16:00:00.000Z",
+          "wordCount": null,
+          "title": "自建 NSFW 图片审核接口：速度、格式与准度的取舍",
+          "imageUrl": null
+        },
+        {
           "id": "https://dusays.com/posts/904/",
           "author": null,
           "description": "<blockquote>\n<p>上一篇讲日常佩戴，这篇讲进阶。Looki 出厂自带的漫画日记、健康报告只是开胃菜，真正好玩的是：把「今天的记录」变成智能体可以随时读取的上下文。下面五个玩法，都是我自己在跑的。</p>\n</blockquote>",
@@ -4131,16 +4371,6 @@
           "wordCount": null,
           "title": "论坛 SEO 实战：从零散帖子到权重跃升的 5 个动作",
           "imageUrl": null
-        },
-        {
-          "id": "https://dusays.com/posts/890/",
-          "author": null,
-          "description": "<blockquote>\n<p>我家那只橘白猫叫「西瓜」。从 Looki 这两年的 DIARY 里我筛出 5 张他直接入镜的图。<strong>算是给西瓜的「日常 5 张」。</strong></p>\n</blockquote>",
-          "link": "https://dusays.com/posts/890/",
-          "publishedOn": "2026-09-28T16:00:00.000Z",
-          "wordCount": null,
-          "title": "我家猫叫西瓜",
-          "imageUrl": null
         }
       ]
     },
@@ -4196,6 +4426,16 @@
       "feedUrl": "https://blog.xiaoz.org/feed",
       "siteUrl": "https://blog.xiaoz.org",
       "articles": [
+        {
+          "id": "https://blog.xiaoz.org/?p=23851",
+          "author": "xiaoz",
+          "description": "Zdir 5 正式发布，这是基于 Golang 与 Vue3 全面重构的轻量私有存储程序，新增保险库、加密分享、跨云传输、多用户等功能…",
+          "link": "https://blog.xiaoz.org/archives/23851",
+          "publishedOn": "2026-12-29T07:14:11.000Z",
+          "wordCount": null,
+          "title": "Zdir 5 正式发布：老用户升级优惠 + 早鸟价限时开放",
+          "imageUrl": null
+        },
         {
           "id": "https://blog.xiaoz.org/?p=23848",
           "author": "xiaoz",
